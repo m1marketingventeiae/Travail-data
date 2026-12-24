@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorer les offres du retail et de la direction commerciale</title>
+<link rel="stylesheet" href="assets/vendor/leaflet.css">
+<script src="assets/vendor/leaflet.js"></script>
+<link rel="stylesheet" href="assets/vendor/MarkerCluster.css">
+<script src="assets/vendor/leaflet.markercluster.js"></script>
+<script src="assets/vendor/chart.umd.js"></script>
+<link rel="stylesheet" href="assets/commun.css?v=8">
+<link rel="stylesheet" href="assets/site.css?v=1">
+</head>
+<body class="explorer">
+<script src="assets/nav.js?v=1"></script>
+<main>
+  <div id="nav-ici"></div>
+  <h1>Explorer les offres</h1>
+  <p class="sous" id="sous">Chargement des données…</p>
+
+  <!-- ============ 1. FILTRES (posés par commun.js) ============ -->
+  <div id="filtres-ici"></div>
+
+  <!-- ============ 2. EN CHIFFRES ============ -->
+  <h2>En chiffres</h2>
+  <div class="chiffres" id="chiffres"></div>
+
+  <!-- ============ 3. OÙ SONT LES OFFRES ============ -->
+  <h2>Où sont les offres</h2>
+  <div class="carte large"><h3>Chaque point est une offre — survolez pour la lire, cliquez pour l'ouvrir</h3>
+    <div class="carte-outils">
+      <button data-vue="france">France</button>
+      <button data-vue="clermont">Clermont</button>
+      <button data-vue="aura">Auvergne-Rhône-Alpes</button>
+      <button data-vue="paris">Île-de-France</button>
+      <button data-fond="gris" class="actif">Fond gris</button>
+      <button data-fond="osm">Fond OpenStreetMap</button>
+      <span class="legende"><span><i style="background:#0a5cff"></i>retail &amp; expérience client</span><span><i style="background:#ff6a00"></i>direction commerciale &amp; international</span></span>
+    </div>
+    <div id="map"></div>
+    <p class="note" id="note-carte"></p></div>
+  <div class="carte" style="margin-top:16px"><h3>De la collecte aux offres analysées <small>— ce qui a été retiré, et pourquoi</small></h3>
+    <div class="zone"><canvas id="g-trace"></canvas></div><p class="lecture" id="l-trace"></p></div>
+  <div class="grille" style="margin-top:16px">
+    <div class="carte"><h3>Répartition par métier <small>— part des offres sélectionnées</small></h3><div class="zone ronde"><canvas id="g-metiers"></canvas></div><p class="lecture" id="l-metiers"></p></div>
+    <div class="carte"><h3>Répartition par niveau de poste <small>— de junior à directeur</small></h3><div class="zone ronde"><canvas id="g-niveaux"></canvas></div><p class="lecture" id="l-niveaux"></p></div>
+    <div class="carte"><h3>Répartition par type de contrat</h3><div class="zone ronde"><canvas id="g-contrats"></canvas></div><p class="lecture" id="l-contrats"></p><div id="t-contrats"></div></div>
+    <div class="carte"><h3>Où sont les offres ? <small>— les 10 départements qui en ont le plus</small></h3><div class="zone"><canvas id="g-departements"></canvas></div><p class="lecture" id="l-departements"></p></div>
+  </div>
+
+  <!-- ============ 4. LE RESTE, PAGE PAR PAGE ============ -->
+  <h2>Le reste, page par page <small>— vos filtres vous suivent</small></h2>
+  <div class="liens">
+    <a class="lien" href="salaires.html"><b>Ce que ça paie</b><span><i id="cle-salaires">—</i> — fourchettes par niveau, par métier, par contrat, et Île-de-France ou ailleurs.</span></a>
+    <a class="lien" href="exigences.html"><b>Ce qu'on vous demande</b><span><i id="cle-exigences">—</i> — expérience, formation, outils et compétences cités dans les annonces.</span></a>
+    <a class="lien" href="recruteurs.html"><b>Qui recrute</b><span><i id="cle-recruteurs">—</i> — entreprises, secteurs, niveau de poste par métier, et les dernières offres.</span></a>
+    <a class="lien" href="mouvement.html"><b>Le marché bouge</b><span><i id="cle-mouvement">—</i> — les extractions successives, la fraîcheur des annonces, et les limites de ces chiffres.</span></a>
+    <a class="lien" href="desordre.html"><b>Qualité des données</b><span><i id="cle-desordre">—</i> — ce qui manque, le salaire en texte et en trois unités, les doublons, les positions approximatives.</span></a>
+  </div>
+
+</main>
+
+<script src="assets/commun.js?v=9"></script>
+<script>
+/* ============ Accueil : chiffres, carte, départements, contrats ============ */
+let carte, calque;
+
+function rendre(offres, D) {
+  const lib = Commun.lib;
+  const n = offres.length;
+
+  /* ---- En chiffres ---- */
+  const avecSal = offres.filter(o => o.smin != null);
+  const mins = avecSal.map(o => o.smin), maxs = avecSal.map(o => o.smax != null ? o.smax : o.smin);
+  const debutants = offres.filter(debutantAccepte).length;
+  const tuiles = [
+    [n, "offres sélectionnées"],
+    [offres.filter(o => IDF.has(o.dep)).length, "en Île-de-France"],
+    [offres.filter(o => o.dep && !IDF.has(o.dep)).length, "dans le reste de la France"],
+    [offres.filter(o => familleContrat(o) === "alt").length, "en alternance"],
+    [pct(debutants, n) + " %", `acceptent un débutant (${debutants})`],
+    [pct(avecSal.length, n) + " %", `affichent un salaire (${avecSal.length})`],
+    [avecSal.length ? euro(mediane(mins), 100) + " → " + euro(mediane(maxs), 100) : "—", "brut annuel affiché, médiane des minima → des maxima"],
+    [avecSal.length ? euro(net(mediane(mins)), 10) + " → " + euro(net(mediane(maxs)), 10) : "—", "net mensuel estimé (× 0,78 / 12, avant impôt)"],
+  ];
+  document.getElementById("chiffres").innerHTML = tuiles.map(([v, l]) => `<div class="chiffre"><b>${v}</b><span>${l}</span></div>`).join("");
+
+  /* ---- Carte + départements + contrats ---- */
+  calque.clearLayers();
+  let places = 0;
+  for (const o of offres) {
+    if (o.lat == null) continue;
+    places++;
+    const g = lib[o.rome] && lib[o.rome].groupe;
+    const m = L.circleMarker([o.lat, o.lon], { radius: 6, color: "#fff", weight: 1, fillColor: COULEURS[g] || couleur, fillOpacity: o.prec === "departement" ? .45 : .9 });
+    m.bindPopup(`<b>${o.intitule}</b>${o.entreprise || "employeur non précisé"} · ${o.lieu || ""}<br>${libContratOffre(o)}${salaireCourt(o) ? " · " + salaireCourt(o) : ""}<br><span style="color:#888">${(lib[o.rome] && lib[o.rome].libelle) || o.rome} · ${libNiv(niv(o))}${o.prec !== "offre" ? " · position : " + o.prec : ""}</span>`, { closeButton: false });
+    m.on("mouseover", function () { this.openPopup(); });
+    m.on("mouseout", function () { this.closePopup(); });
+    if (o.url) m.on("click", () => window.open(o.url, "_blank", "noopener"));
+    calque.addLayer(m);
+  }
+  document.getElementById("note-carte").textContent =
+    `${places} offres placées, ${n - places} sans lieu précis (« France », « Île-de-France »…). Les chiffres sont des grappes : cliquez pour zoomer, molette ou boutons pour naviguer. Point pâle : placé au centre du département.`;
+
+  /* ---- Trace du nettoyage : avant tout graphique, d'où viennent les offres analysées (TD 1) ---- */
+  const trace = D.trace || [];
+  if (trace.length) {
+    zoneSelonBarres("g-trace", trace.length, 34);
+    dessiner("g-trace", "bar",
+      { labels: trace.map(t => [].concat(t[0], t[2] ? "− " + t[2].toLocaleString("fr-FR") : "")),
+        datasets: [{ data: trace.map(t => t[1]), backgroundColor: trace.map((t, i) => i === 0 ? "#a7c9ff" : i === trace.length - 1 ? "#2a6ad4" : "#5f9bf5"), borderRadius: 4 }] },
+      { indexAxis: "y", layout: { padding: { right: 50 } },
+        plugins: { tooltip: { callbacks: { label: c => `${c.parsed.x.toLocaleString("fr-FR")} offres restantes` } } },
+        scales: { x: { beginAtZero: true, title: { display: true, text: "offres restantes" } }, y: { grid: { display: false }, ticks: { autoSkip: false } } } },
+      [{ id: "boutBarre", afterDatasetsDraw(ch) { const { ctx } = ch; ctx.save(); ctx.font = "600 12px system-ui, sans-serif"; ctx.fillStyle = "#1d1d1f"; ctx.textBaseline = "middle";
+          ch.getDatasetMeta(0).data.forEach((b, i) => ctx.fillText(trace[i][1].toLocaleString("fr-FR"), b.x + 6, b.y)); ctx.restore(); } }]);
+    lecture("l-trace", `On part de ${trace[0][1].toLocaleString("fr-FR")} offres collectées et on en garde ${trace[trace.length - 1][1].toLocaleString("fr-FR")} : les analyses portent sur ces ${trace[trace.length - 1][1].toLocaleString("fr-FR")} offres, pas sur ${trace[0][1].toLocaleString("fr-FR")} (la plus forte perte vient des annonces sans salaire : ${trace.find(t => /salaire/.test(t[0]))[2].toLocaleString("fr-FR")}).`);
+  }
+
+  // Ordre de lecture : d'abord le métier, puis le niveau de poste, puis le contrat, enfin le lieu.
+  const parMetier = compter(offres, o => o.rome);
+  camembert("g-metiers", parMetier.map(x => (lib[x[0]] && lib[x[0]].libelle) || x[0]), parMetier.map(x => x[1]));
+  const niveauxPresents = NIVEAUX.map(([k, l]) => [k, l, offres.filter(o => niv(o) === k).length]).filter(x => x[2] > 0);
+  camembert("g-niveaux", niveauxPresents.map(x => x[1]), niveauxPresents.map(x => x[2]), niveauxPresents.map(x => COUL_NIV[x[0]]));
+  const contrats = CONTRATS.map(([k, l]) => [k, l, offres.filter(o => familleContrat(o) === k).length]).filter(x => x[2] > 0);
+  camembert("g-contrats", contrats.map(x => x[1]), contrats.map(x => x[2]), contrats.map(x => COUL_CONTRAT[x[0]]));
+  const deps = compter(offres, o => o.dep || null).slice(0, 10);
+  zoneSelonBarres("g-departements", deps.length, 30);
+  barres("g-departements", deps.map(x => x[0]), deps.map(x => x[1]), true, " offres");
+
+  // Une phrase de lecture sous chaque graphique : ce qu'on voit, sur combien d'offres.
+  if (parMetier.length) lecture("l-metiers", `${(lib[parMetier[0][0]] || {}).libelle || parMetier[0][0]} est le métier le plus représenté : ${parMetier[0][1]} offres sur ${n} (${pct(parMetier[0][1], n)} %).`);
+  if (niveauxPresents.length) { const top = [...niveauxPresents].sort((a, b) => b[2] - a[2])[0]; lecture("l-niveaux", `Niveau le plus fréquent : ${top[1]}, ${top[2]} offres sur ${n} (${pct(top[2], n)} %) ; niveau déduit de l'intitulé.`); }
+  tableauFrequences("t-contrats", contrats.map(x => [x[1], x[2]]).sort((a, b) => b[1] - a[1]), n);
+  if (contrats.length) { const top = [...contrats].sort((a, b) => b[2] - a[2])[0]; lecture("l-contrats", `${top[1]} : ${top[2]} offres sur ${n} (${pct(top[2], n)} %). Un contrat non précisé (Adzuna, parfois Indeed) est supposé CDI.`); }
+  if (deps.length) lecture("l-departements", `Le département ${deps[0][0]} compte le plus d'offres : ${deps[0][1]} sur ${n} (${pct(deps[0][1], n)} %) ; les offres sans département ne sont pas comptées.`);
+
+  /* ---- Le chiffre-clé de chaque page ---- */
+  const employeurs = new Set(offres.map(o => (o.entreprise || "").toLowerCase()).filter(Boolean)).size;
+  const fraiches = offres.map(age).filter(j => j != null && j >= 0 && j < 7).length;
+  const extractions = (D.serie || []).length;
+  // Accord au pluriel : le nom et l'adjectif prennent un « s », le verbe prend « nt ».
+  // Sans ça on lit « 0 employeur différents » ou « 944 offres affiche un salaire ».
+  const s = k => k > 1 ? "s" : "", nt = k => k > 1 ? "nt" : "";
+  document.getElementById("cle-salaires").textContent = `${avecSal.length} offre${s(avecSal.length)} affiche${nt(avecSal.length)} un salaire`;
+  document.getElementById("cle-exigences").textContent = `${debutants} offre${s(debutants)} accepte${nt(debutants)} un débutant`;
+  document.getElementById("cle-recruteurs").textContent = `${employeurs} employeur${s(employeurs)} différent${s(employeurs)}`;
+  const X = D.desordre;
+  if (X) document.getElementById("cle-desordre").textContent = `${pct(X.sans_salaire, X.total)} % des offres collectées sans salaire`;
+  document.getElementById("cle-mouvement").textContent = `${fraiches} offre${s(fraiches)} de moins de 7 jours, ${extractions} extraction${s(extractions)}`;
+}
+
+/* ---- La carte, créée une fois : elle n'attend pas les données ---- */
+const VUES = { france: [[46.4, 2.4], 6], clermont: [[45.78, 3.09], 11], aura: [[45.5, 4.6], 8], paris: [[48.8, 2.4], 10] };
+const FONDS = {
+  gris: L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", { maxZoom: 16, attribution: "Tiles &copy; Esri, HERE, Garmin, OpenStreetMap" }),
+  osm: L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "&copy; OpenStreetMap" }),
+};
+carte = L.map("map", { scrollWheelZoom: true, zoomSnap: .5, zoomControl: true }).setView(...VUES.france);
+FONDS.gris.addTo(carte);
+// Grappes : un chiffre par zone tant qu'on est loin, les points individuels dès qu'on zoome.
+calque = L.markerClusterGroup({
+  maxClusterRadius: 45, disableClusteringAtZoom: 12, spiderfyOnMaxZoom: true, showCoverageOnHover: false, chunkedLoading: true,
+  iconCreateFunction: c => { const k = c.getChildCount(), t = k < 10 ? "petite" : k < 100 ? "moyenne" : "grande", dia = k < 10 ? 28 : k < 100 ? 36 : 46;
+    return L.divIcon({ html: `<div class="grappe ${t}" style="width:${dia}px;height:${dia}px">${k}</div>`, className: "", iconSize: [dia, dia] }); }
+}).addTo(carte);
+document.querySelectorAll("[data-vue]").forEach(b => b.addEventListener("click", () => carte.flyTo(...VUES[b.dataset.vue])));
+document.querySelectorAll("[data-fond]").forEach(b => b.addEventListener("click", () => {
+  Object.values(FONDS).forEach(fo => carte.removeLayer(fo)); FONDS[b.dataset.fond].addTo(carte);
+  document.querySelectorAll("[data-fond]").forEach(x => x.classList.toggle("actif", x === b));
+}));
+
+Commun.demarrer(rendre);
+</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Situer une offre du retail ou du commerce</title>
+<meta name="description" content="Comparez un salaire proposé aux offres observées du même type et à une estimation à profil égal.">
+<link rel="stylesheet" href="assets/site.css?v=1">
+</head>
+<body class="etude">
+<script src="assets/nav.js?v=1"></script>
+<main>
+<section class="bande jaune"><div>
+<h1>Situer une offre</h1><p class="chapo">Entrez un salaire proposé : la page le compare aux CDI du même type, relevés au 26 octobre 2026.</p>
+<div class="deux"><form class="situer" id="f">
+<label>Famille de métiers<select name="fam"><option>Magasin</option><option>Réseau et client</option><option>Direction commerciale</option></select></label>
+<label>Niveau de poste<select name="niv"><option value="charge">Chargé·e</option><option value="responsable" selected>Responsable</option><option value="directeur">Directeur·rice</option></select></label>
+<label>Années d'expérience demandées<input type="number" name="exp" min="0" max="10" value="2" inputmode="numeric"></label>
+<label>Salaire brut annuel proposé, en euros<input type="number" name="sal" min="15000" max="200000" step="500" value="30000" inputmode="numeric"></label>
+<label class="coche"><input type="checkbox" name="idf"> Poste en Île-de-France</label>
+<label class="coche"><input type="checkbox" name="ang"> Anglais cité dans l'annonce</label></form>
+<div id="res" data-r aria-live="polite"></div></div>
+</div></section>
+<section class="bande "><div>
+<h2>D'où viennent ces deux repères</h2><div class="deux"><div><h3>Les offres observées</h3><p>Ce sont les salaires affichés par les annonces de la même famille et du même niveau, toutes sources confondues. Le rang ne tient compte ni de l'expérience ni de la région.</p></div>
+<div><h3>L'estimation à profil égal</h3><p>Elle additionne les effets de la régression : famille, niveau, expérience, région, anglais. Elle repose sur les <span data-v="h3.avec_anglais.n|n"></span> offres de France Travail qui précisent l'expérience, une source qui affiche des salaires plus bas que les autres. Elle n'explique que <span data-v="h3.avec_anglais.r2|part"></span> des différences : c'est un ordre de grandeur, pas une promesse.</p></div></div>
+</div></section>
+</main>
+<script src="assets/etude.js?v=1"></script>
+<script>Etude.demarrer((A, R) => {
+  const ROME = Object.fromEntries(Object.entries(A.familles).map(([f, m]) => [f, m.map(x => x[0])])), C = A.h3.avec_anglais.coefs, f = document.getElementById("f");
+  const base = R.offres.filter(o => o.famille === "cdi" && o.temps !== "partiel" && o.smin != null).map(o => ({ o, s: (o.smin + (o.smax ?? o.smin)) / 2 })).filter(x => x.s >= 15000 && x.s <= 200000);
+  const q = (t, p) => { const i = (t.length - 1) * p, b = Math.floor(i); return t[b] + (t[Math.min(b + 1, t.length - 1)] - t[b]) * (i - b); };
+  const calcul = () => {
+    const fam = f.fam.value, niv = f.niv.value, exp = Math.max(0, Math.min(10, +f.exp.value || 0)), sal = +f.sal.value;
+    const memes = base.filter(x => ROME[fam].includes(x.o.rome) && x.o.niveau === niv).map(x => x.s).sort((a, b) => a - b), res = document.getElementById("res");
+    if (!(sal >= 15000 && sal <= 200000)) { res.innerHTML = "<p>Entrez un salaire brut annuel entre 15 000 et 200 000 €.</p>"; return; }
+    if (memes.length < 20) { res.innerHTML = `<h2>Trop peu d'offres comparables</h2><p>Seulement ${memes.length} offre${memes.length > 1 ? "s" : ""} de ce type : un rang n'aurait pas de sens. Essayez un autre niveau de poste.</p>`; return; }
+    const sous = memes.filter(s => s < sal).length, ex = memes.filter(s => s === sal).length, rang = Math.round(100 * (sous + ex / 2) / memes.length), [q1, m, q3] = [.25, .5, .75].map(p => Math.round(q(memes, p)));
+    const est = C.constante.b + (C[fam]?.b ?? 0) + (C[niv]?.b ?? 0) + exp * C["Année d'expérience"].b + (f.idf.checked ? C["Île-de-France"].b : 0) + (f.ang.checked ? C["Anglais cité"].b : 0);
+    const a = 15000, b = Math.max(90000, sal * 1.05), w = Math.max(260, res.clientWidth), x = v => (Math.min(v, b) - a) / (b - a) * w, ancre = v => x(v) < 70 ? "start" : x(v) > w - 70 ? "end" : "middle";
+    const ec = sal - m;
+    res.innerHTML = `<h2>${rang < 25 ? "Dans le quart le moins payé" : rang < 45 ? "Sous la médiane" : rang <= 55 ? "Proche de la médiane" : rang <= 75 ? "Au-dessus de la médiane" : "Dans le quart le mieux payé"}</h2>
+      <p>${FORMATS.eur(sal)} dépasse environ ${rang} % des ${nbf(memes.length)} offres du même type. ${Math.abs(ec) < 1 ? "C'est exactement la médiane." : `C'est ${FORMATS.eur(ec)} de ${ec > 0 ? "plus" : "moins"} que la médiane.`}</p>
+      <div class="g"><svg viewBox="0 0 ${w} 118" height="118" role="img" aria-label="Position du salaire parmi les offres comparables">
+        ${memes.map(s => `<rect x="${x(s)}" y="46" width="1.5" height="30" fill="#16161a" opacity=".28"/>`).join("")}
+        <rect x="${x(q1)}" y="80" width="${x(q3) - x(q1)}" height="6" rx="3" fill="#16161a"/>${T((x(q1) + x(q3)) / 2, 106, "la moitié des offres", 'text-anchor="middle"')}
+        ${L(x(sal), 26, x(sal), 90, 'stroke="#b3261e" stroke-width="3"')}${T(x(sal), 18, "votre offre, " + FORMATS.eur(sal), `text-anchor="${ancre(sal)}" font-weight="600"`)}</svg></div>
+      <dl class="fiche"><dt>Médiane</dt><dd>${FORMATS.eur(m)}</dd><dt>Moitié centrale</dt><dd>de ${FORMATS.eur(q1)} à ${FORMATS.eur(q3)}</dd><dt>Estimation à profil égal</dt><dd>environ ${FORMATS.cent(est)} (annonces France Travail)</dd></dl>`;
+  };
+  f.addEventListener("input", calcul); f.addEventListener("submit", e => e.preventDefault()); addEventListener("resize", calcul); calcul();
+});</script>
+</body>
+</html>

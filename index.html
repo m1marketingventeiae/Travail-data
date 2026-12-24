@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quitter le magasin ? Les salaires du retail, lus dans les annonces</title>
+<meta name="description" content="Étude des salaires affichés dans le retail, la relation client et la direction commerciale : ce que rapporte le fait de quitter le magasin.">
+<link rel="stylesheet" href="assets/site.css?v=1">
+</head>
+<body class="etude">
+<script src="assets/nav.js?v=1"></script>
+<main>
+<section class="bande jaune"><div>
+<h1>Les postes en magasin sont affichés <span data-v="h2.paires.1.ecart|mille"></span> de moins par an</h1>
+<p class="chapo">C'est l'écart de salaire moyen avec la direction commerciale, mesuré sur <span data-v="echantillon.salaires|n"></span> CDI au 26 octobre 2026. Ni le niveau de poste, ni l'expérience, ni la région ne l'expliquent.</p>
+<div class="rayon"><div class="etiquette"><b>Magasin</b><span>Responsable ou directeur de boutique, management de magasin</span><strong><span data-v="h2.groupes.Magasin.mediane|eur"></span></strong><svg data-code="Magasin" aria-hidden="true"></svg><small>médiane de <span data-v="h2.groupes.Magasin.n|n"></span> offres</small></div><div class="etiquette"><b>Réseau et client</b><span>Animation de réseau, relation client, grands comptes</span><strong><span data-v="h2.groupes.Réseau et client.mediane|eur"></span></strong><svg data-code="Réseau et client" aria-hidden="true"></svg><small>médiane de <span data-v="h2.groupes.Réseau et client.n|n"></span> offres</small></div><div class="etiquette"><b>Direction commerciale</b><span>Stratégie commerciale, ingénierie d'affaires</span><strong><span data-v="h2.groupes.Direction commerciale.mediane|eur"></span></strong><svg data-code="Direction commerciale" aria-hidden="true"></svg><small>médiane de <span data-v="h2.groupes.Direction commerciale.n|n"></span> offres</small></div></div>
+<p class="note">Salaires bruts annuels affichés. Chaque trait du code-barres représente 2,5 % des offres, placé selon son salaire, de 15 000 à 100 000 €.</p>
+</div></section>
+<section class="bande "><div>
+<div class="deux"><div><h2>Le retail ne forme pas un bloc</h2>
+<p>Nous voulions savoir si le retail paie moins que la direction commerciale. Pris en entier, oui : <span data-v="h1.ecart|eur"></span> de moins en moyenne.</p>
+<p>Mais ce chiffre mélange deux mondes. Quand on sépare le magasin du reste, c'est lui qui porte l'écart. Les métiers de réseau, de relation client et de grands comptes affichent en moyenne presque autant que la direction commerciale.</p>
+<p class="note">Une réserve : sur les seules annonces de France Travail, cette deuxième famille paie nettement moins (<span data-v="robustesse.1.medianes.1|eur"></span> de médiane contre <span data-v="robustesse.1.medianes.2|eur"></span>). Le magasin, lui, reste dernier dans toutes les sources.</p></div>
+<div><figure><div class="t">Comment se répartissent les salaires affichés</div><div class="g" data-g="familles"></div><figcaption>Les offres en magasin se serrent autour de 30 000 €, celles des deux autres familles s'étalent bien au-delà de 50 000 €. <span data-v="echantillon.salaires|n"></span> CDI, au 26 octobre 2026, toutes sources.</figcaption></figure></div></div>
+</div></section>
+<section class="bande doux"><div>
+<div class="deux"><div><h2>Devenir directeur de magasin ne suffit pas à combler l'écart</h2>
+<p>La moitié des postes de direction en magasin affichent moins de <span data-v="niveaux.Magasin.directeur.mediane|eur"></span>. Pour un simple responsable en direction commerciale, la médiane est déjà à <span data-v="niveaux.Direction commerciale.responsable.mediane|eur"></span>.</p>
+<p>À niveau de poste, expérience et région égaux, l'écart avec la direction commerciale reste de <span data-v="h3.modeles.2.coefs.Magasin.b|cent"></span> sur les annonces de France Travail.</p></div>
+<div><figure><div class="t">Salaire médian selon le niveau de poste</div><div class="g" data-g="niveaux"></div><figcaption>Le point est la médiane, la barre claire couvre la moitié centrale des offres. À chaque niveau, le magasin est le moins payé. Niveau déduit de l'intitulé, CDI au 26 octobre 2026.</figcaption></figure><p class="legende"><span><i style="background:var(--magasin)"></i>Magasin</span><span><i style="background:var(--reseau)"></i>Réseau et client</span><span><i style="background:var(--commercial)"></i>Direction commerciale</span></p></div></div>
+</div></section>
+<section class="bande "><div>
+<h2>Nos hypothèses, et ce que les tests en disent</h2>
+<div class="table"><table class="verdicts"><thead><tr><th>Hypothèse</th><th>Résultat</th><th>Taille de l'effet</th><th>Verdict</th></tr></thead><tbody>
+<tr><td><a href="tests.html#h1">H1. Le retail paie moins que la direction commerciale</a></td><td><span data-v="h1.ecart|eurs"></span>, <span data-v="h1.p|p"></span></td><td>d = <span data-v="h1.d|abs2"></span>, <span data-v="h1.d|effet_d"></span></td><td><span class="verdict oui">Confirmée</span></td></tr>
+<tr><td><a href="tests.html#h2">H2. L'écart vient surtout du magasin</a></td><td>F = <span data-v="h2.welch_f|d1"></span>, <span data-v="h2.welch_p|p"></span></td><td>êta² = <span data-v="h2.eta2|d2"></span>, <span data-v="h2.eta2|effet_eta"></span></td><td><span class="verdict oui">Confirmée</span></td></tr>
+<tr><td><a href="tests.html#h3">H3. L'écart subsiste à profil égal</a></td><td><span data-v="h3.modeles.2.coefs.Magasin.b|eurs"></span>, <span data-v="h3.modeles.2.coefs.Magasin.p|p"></span></td><td>R² = <span data-v="h3.modeles.2.r2|d2"></span></td><td><span class="verdict oui">Confirmée</span></td></tr>
+<tr><td><a href="tests.html#h4">H4. L'Île-de-France paie mieux</a></td><td><span data-v="h4.ecart|eurs"></span> brut, <span data-v="h3.modeles.2.coefs.Île-de-France.b|eurs"></span> à profil égal (<span data-v="h3.modeles.2.coefs.Île-de-France.p|p"></span>)</td><td>d = <span data-v="h4.d|abs2"></span>, <span data-v="h4.d|effet_d"></span></td><td><span class="verdict reserve">En partie</span></td></tr>
+<tr><td><a href="tests.html#h5">H5. Toutes les familles n'ouvrent pas autant aux débutants</a></td><td>chi² = <span data-v="h5.chi2|d1"></span>, <span data-v="h5.p|p"></span></td><td>V = <span data-v="h5.v|d2"></span>, <span data-v="h5.v|effet_v"></span></td><td><span class="verdict oui">Confirmée</span></td></tr>
+<tr><td><a href="tests.html#h6">H6. L'anglais est moins cité en magasin</a></td><td>chi² = <span data-v="h6.chi2|d1"></span>, <span data-v="h6.p|p"></span></td><td>V = <span data-v="h6.v|d2"></span>, <span data-v="h6.v|effet_v"></span></td><td><span class="verdict oui">Confirmée</span></td></tr>
+<tr><td><a href="tests.html#h7">H7. Les grandes entreprises paient mieux</a></td><td><span data-v="entreprises.modele.coefs.Grande entreprise.b|eurs"></span> à profil égal (<span data-v="entreprises.modele.coefs.Grande entreprise.p|p"></span>)</td><td>êta² = <span data-v="entreprises.anova.eta2|d3"></span>, <span data-v="entreprises.anova.eta2|effet_eta"></span></td><td><span class="verdict non">Non confirmée</span></td></tr>
+</tbody></table></div>
+</div></section>
+<section class="bande doux"><div>
+<h2>Aller plus loin</h2><div class="pages">
+<a href="situer.html"><b>Situer une offre</b><span>Comparez un salaire proposé aux annonces du même type.</span></a>
+<a href="recommandations.html"><b>Recommandations</b><span>Ce que nous en tirons, et ce que ces données ne permettent pas de dire.</span></a>
+<a href="donnees.html"><b>Les données</b><span>Les sources, le nettoyage, les variables et le groupe témoin.</span></a>
+<a href="explorer.html"><b>Explorer les offres</b><span>La carte de France, les filtres par métier et les annonces une à une.</span></a></div>
+</div></section>
+</main>
+<script src="assets/etude.js?v=1"></script>
+<script>Etude.demarrer();</script>
+</body>
+</html>

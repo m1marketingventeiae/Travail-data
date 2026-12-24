@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les données : sources, nettoyage, variables</title>
+<meta name="description" content="D'où viennent les offres, ce qui a été retiré, comment les variables sont construites, et le groupe témoin.">
+<link rel="stylesheet" href="assets/site.css?v=1">
+</head>
+<body class="etude">
+<script src="assets/nav.js?v=1"></script>
+<main>
+<section class="bande jaune"><div>
+<h1>Les données</h1><p class="chapo"><span data-v="echantillon.offres|n"></span> offres publiées par <span data-v="echantillon.employeurs|n"></span> employeurs, relevées jusqu'au 26 octobre 2026. <span data-v="echantillon.salaires|n"></span> sont des CDI au salaire exploitable : ce sont elles qui servent aux comparaisons de salaire.</p>
+</div></section>
+<section class="bande "><div>
+<div class="deux"><div><h2>Cinq sources, une base principale</h2><p>France Travail donne le texte complet des annonces, l'expérience et l'activité de l'employeur. Les quatre autres sites, relevés en partie à la main en octobre, élargissent l'échantillon mais ne donnent que l'intitulé, le lieu et le salaire.</p><p>Les questions sur l'expérience et l'anglais ne portent donc que sur France Travail.</p></div><div class="table" id="sources"></div></div>
+</div></section>
+<section class="bande doux"><div>
+<div class="deux"><div><h2>Ce qui a été retiré, et pourquoi</h2><p>Le filtre le plus lourd est le salaire : sans lui, pas de comparaison possible. Viennent ensuite les annonces sans nom d'employeur, les doublons et les écoles qui publient des offres d'alternance.</p><p>Deux corrections ont compté : les annonces d'« agent commercial indépendant » ne sont plus comptées comme des CDI, et les conducteurs de travaux classés par erreur en relation client sont écartés.</p><p><a href="desordre.html">Voir le désordre de la base brute</a></p></div><div><figure><div class="t">De la collecte aux offres analysées</div><div class="g" data-g="entonnoir"></div><figcaption>Chaque barre donne les offres restantes après l'étape. Collecte arrêtée au 26 octobre 2026.</figcaption></figure></div></div>
+</div></section>
+<section class="bande "><div>
+<div class="deux"><div><h2>Qui affiche un salaire ?</h2><p>Garder les seules offres avec salaire n'est pas neutre. Les annonces de réseau et de relation client en affichent moins souvent : leur moyenne repose sur une part plus étroite du marché.</p></div><div><figure><div class="t">Part des offres qui affichent un salaire</div><div class="g" data-g="affichage"></div><figcaption>Calculé sur les offres de France Travail, avant de retirer celles qui n'en ont pas, au 26 octobre 2026.</figcaption></figure></div></div>
+</div></section>
+<section class="bande doux"><div>
+<h2>Les variables</h2><div class="table"><table><thead><tr><th>Variable</th><th>Nature</th><th>Comment elle est obtenue</th></tr></thead><tbody><tr><td>Métier</td><td>Qualitative nominale</td><td>Code ROME, sept modalités</td></tr><tr><td>Famille</td><td>Qualitative nominale</td><td>Trois modalités, construites par nous à partir du métier</td></tr><tr><td>Niveau de poste</td><td>Qualitative ordinale</td><td>Déduit de l'intitulé : assistant·e, chargé·e, responsable, directeur·rice</td></tr><tr><td>Salaire</td><td>Quantitative continue</td><td>Milieu de la fourchette, ramené en brut annuel ; le seul chiffre donné sinon</td></tr><tr><td>Expérience demandée</td><td>Quantitative</td><td>En années, France Travail seulement</td></tr><tr><td>Débutant accepté</td><td>Qualitative, oui ou non</td><td>France Travail seulement</td></tr><tr><td>Anglais cité</td><td>Qualitative, oui ou non</td><td>Cherché dans le texte, France Travail seulement</td></tr><tr><td>Île-de-France</td><td>Qualitative, oui ou non</td><td>Déduite du département</td></tr><tr><td>Contrat</td><td>Qualitative nominale</td><td>CDI, CDD, intérim, alternance, indépendant</td></tr><tr><td>Source</td><td>Qualitative nominale</td><td>Site où l'annonce a été relevée</td></tr></tbody></table></div>
+</div></section>
+<section class="bande "><div>
+<div class="deux"><div><h2>Un groupe témoin : le marketing</h2><p>Pour savoir si le magasin est vraiment à part, nous avons repris les <span data-v="temoin.metiers|n"></span> métiers du marketing suivis par le dépôt du cours, le même jour, sur la même source et avec les mêmes règles.</p><p>Le magasin est aussi derrière le marketing, de <span data-v="temoin.anova.paires.2.ecart|eur"></span>. Le réseau et la relation client en sont proches, la direction commerciale est au-dessus.</p><p>Ce témoin sert aussi à juger l'âge de nos données : entre le 26 octobre et le <span data-v="temoin.dates.1|date"></span>, son salaire moyen a varié de <span data-v="temoin.stabilite.ecart|eurs"></span>, un écart non significatif (<span data-v="temoin.stabilite.p|p"></span>). Une partie des annonces est présente aux deux dates.</p></div>
+<div><figure><div class="t">Écarts de salaire moyen, France Travail seul</div><div class="g" data-g="temoin"></div><figcaption>Quatre familles comparées deux à deux, au 26 octobre 2026. Un intervalle gris contient zéro : pas de différence établie.</figcaption></figure></div></div>
+</div></section>
+<section class="bande doux"><div>
+<div class="deux"><div><h2>Le croisement avec la base des entreprises</h2><p>Les annonces ne donnent pas le numéro SIREN. Nous avons donc cherché chaque employeur par son nom dans la base publique des entreprises, pour connaître sa taille et son activité.</p><p><span data-v="entreprises.trouves|n"></span> employeurs sur <span data-v="entreprises.employeurs|n"></span> ont été retrouvés. Nous n'acceptons qu'un nom identique, sinon l'employeur reste inconnu. Sur 40 rapprochements tirés au hasard et relus, 4 paraissent douteux : des sigles courts portés par plusieurs entreprises.</p><p>Ce croisement montre aussi combien d'annonces passent par un cabinet ou une agence. Le nom affiché n'est alors pas celui du futur employeur.</p></div>
+<div><figure><div class="t">Part des offres publiées par un intermédiaire</div><div class="g" data-g="intermediaires"></div><figcaption>Cabinets de recrutement, conseil et intérim, d'après l'activité officielle ou le nom. <span data-v="entreprises.intermediaires.n|n"></span> offres dont l'employeur est retrouvé, hors annonces d'indépendants, au 26 octobre 2026.</figcaption></figure></div></div>
+</div></section>
+<section class="bande "><div>
+<h2>Refaire nos calculs</h2><p>Tout est public et aucune clé n'est nécessaire. Depuis une copie du dépôt :</p>
+<pre>pip install -r requirements.txt
+python3 scripts/resumer.py       # nettoie et assemble les offres
+python3 scripts/temoin.py        # prépare le groupe témoin
+python3 scripts/entreprises.py   # retrouve la taille et l'activité des employeurs
+python3 scripts/analyser.py      # lance les tests</pre>
+<p><a href="data/resume.json" download>Les offres nettoyées (JSON)</a>, <a href="data/analyses.json" download>les résultats des tests (JSON)</a> et <a href="https://github.com/m1marketingventeiae/Travail-data">le dépôt complet</a>.</p>
+</div></section>
+</main>
+<script src="assets/etude.js?v=1"></script>
+<script>Etude.demarrer(A => {
+  const t = Object.entries(A.echantillon.par_source), n = A.echantillon.offres; let cumul = 0;
+  document.getElementById("sources").innerHTML = tableau(["Source", "Offres", "Part", "Part cumulée"], t.map(([s, v]) => [s, nbf(v), nbf(100 * v / n, 1) + " %", nbf(100 * (cumul += v) / n, 1) + " %"]));
+});</script>
+</body>
+</html>

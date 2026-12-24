@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le marché bouge — retail, expérience client et direction commerciale internationale</title>
+<script src="assets/vendor/chart.umd.js"></script>
+<link rel="stylesheet" href="assets/commun.css?v=8">
+<link rel="stylesheet" href="assets/site.css?v=1">
+</head>
+<body class="explorer">
+<script src="assets/nav.js?v=1"></script>
+<main>
+  <div id="nav-ici"></div>
+  <h1>Le marché bouge</h1>
+  <p class="sous" id="sous">Chargement des données…</p>
+
+  <div id="filtres-ici"></div>
+
+  <div class="grille" style="margin-top:24px">
+    <div class="carte large"><h3>1. Combien d'offres sont publiées chaque semaine ? <small>— courbe des deux derniers mois</small></h3><div class="zone"><canvas id="g-semaines"></canvas></div>
+      <p class="lecture" id="note-serie"></p></div>
+    <div class="carte"><h3>2. Fraîcheur des annonces <small>— âge des offres, de la plus récente à la plus ancienne</small></h3><div class="zone"><canvas id="g-fraicheur"></canvas></div>
+      <p class="lecture" id="l-fraicheur"></p></div>
+  </div>
+
+  <h2 id="limites">Ce que ces chiffres n'autorisent pas à conclure</h2>
+  <p class="note">Canaux : France Travail, complété par Adzuna, Welcome to the Jungle, Indeed et HelloWork ; ils n'hébergent pas toutes les offres cadres (APEC et LinkedIn en publient d'autres).
+  Les offres de Welcome to the Jungle (compte connecté) et de HelloWork sont relevées à la main avec leur date, leur contrat et leur salaire ; celles d'Adzuna et d'Indeed aussi (une recherche par métier, 30 derniers jours, la première page seulement pour Indeed), mais leur date est posée au milieu de cette fenêtre et un contrat non affiché est supposé CDI. Ne sont gardées que les annonces de moins de deux mois, avec un nom d'employeur et un salaire lisible, hors écoles et organismes de formation, sans doublon (même employeur, même intitulé, même département) : les chiffres décrivent les annonces les plus transparentes, pas tout le marché. Le net mensuel est une estimation (brut × 0,78 / 12, avant impôt sur le revenu).
+  Le niveau de poste (assistant·e, chargé·e, responsable, directeur·rice) est déduit de l'intitulé de l'annonce : c'est une approximation, un « chef de projet » n'encadre pas toujours.
+  La formation et la qualification ne sont renseignées que par une minorité d'annonces : les pourcentages qui s'y rapportent portent sur ce petit sous-ensemble, pas sur tout le marché.
+  Les agences d'intérim et de recrutement sont surreprésentées parmi les employeurs et les secteurs : elles publient beaucoup, parfois la même offre plusieurs fois.
+  Un seul annonceur peut fausser une colonne entière : les réseaux de vente à domicile et de franchise publient des centaines d'annonces « commerciales » au texte identique, qui ne sont pas des postes salariés. Le filtre « Freelance » permet de les mettre de côté.
+  L'API ne renvoie que 1 150 offres par requête : les métiers généralistes (management de magasin de détail, relation commerciale grands comptes…) en ont souvent davantage, leur total est juste mais le détail n'en montre qu'une partie.
+  Une langue citée dans une annonce n'est pas toujours une langue exigée (« l'anglais est un plus ») ; « export » ou « international » dans le texte ne dit pas quelle part du poste se joue hors de France.
+  La grille d'outils est la nôtre, elle est dans <code>scripts/resumer.py</code>. Un point placé au centre d'une commune ou d'un département n'est pas l'adresse de l'employeur.</p>
+
+</main>
+
+<script src="assets/commun.js?v=9"></script>
+<script>
+/* ============ Le marché bouge ============ */
+function rendre(offres, D) {
+  const f = Commun.f;
+
+  // Semaines (du lundi), dans l'ordre chronologique, y compris les semaines sans aucune offre.
+  const lundi = t => { const d = new Date(t); const j = (d.getUTCDay() + 6) % 7; return new Date(d.getTime() - j * 86400000).toISOString().slice(0, 10); };
+  const dates = offres.map(o => o.date).filter(Boolean).sort();
+  if (dates.length) {
+    const parSem = new Map();
+    for (let t = Date.parse(lundi(dates[0])); t <= Date.parse(lundi(dates[dates.length - 1])); t += 7 * 86400000) parSem.set(new Date(t).toISOString().slice(0, 10), 0);
+    dates.forEach(d => { const k = lundi(d); parSem.set(k, (parSem.get(k) || 0) + 1); });
+    courbe("g-semaines", [...parSem.keys()].map(k => "sem. du " + dateFr(k, true)), [...parSem.values()], "offres publiées");
+    const vals = [...parSem.values()], pic = vals.indexOf(Math.max(...vals));
+    lecture("note-serie", `${dates.length} offres publiées entre le ${dateFr(dates[0])} et le ${dateFr(dates[dates.length - 1])} ; pic la semaine du ${dateFr([...parSem.keys()][pic])} avec ${vals[pic]} offres. La dernière semaine peut être incomplète, et les offres Adzuna et Indeed sont datées approximativement.`);
+  }
+
+  const FRAIS = [["Moins de 7 jours", j => j < 7], ["7 à 14 jours", j => j >= 7 && j < 14], ["14 à 30 jours", j => j >= 14 && j < 30], ["30 à 60 jours", j => j >= 30]];
+  const ages = offres.map(age).filter(j => j != null && j >= 0);
+  const parAge = FRAIS.map(([, test]) => ages.filter(test).length);
+  colonnes("g-fraicheur", FRAIS.map(x => x[0]), parAge);
+  lecture("l-fraicheur", `${parAge[0]} offres sur ${ages.length} (${pct(parAge[0], ages.length)} %) ont moins de 7 jours ; seules les annonces de moins de deux mois sont gardées. Candidatez d'abord aux plus fraîches.`);
+}
+
+Commun.demarrer(rendre);
+</script>
+</body>
+</html>
