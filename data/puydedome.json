@@ -1,0 +1,8911 @@
+{
+"annonces": 130,
+"annonces_nommees": 113,
+"annonces_ambigues": 1,
+"entreprises": [
+{
+"siren": "343262622",
+"nom": "LIDL (LIDL)",
+"naf": "47.11D",
+"effectif": "53",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "784939688",
+"nom": "PICARD SURGELES",
+"naf": "47.11A",
+"effectif": "52",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "753308238",
+"nom": "ACTION FRANCE",
+"naf": "47.19B",
+"effectif": "53",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "542095336",
+"nom": "LAGARDERE TRAVEL RETAIL FRANCE (COFEC - RELAY, RELAY STORE, RELAY SHOP, RELAY WEB, RELAY INTERNATIONAL)",
+"naf": "47.62Z",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "425050556",
+"nom": "CARGLASS S.A.S. (CARGLASS PARE-BRISE COURBEVOIE)",
+"naf": "45.32Z",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "318083110",
+"nom": "AMPLIFON FRANCE (CCAW)",
+"naf": "47.74Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "528648892",
+"nom": "CHAUSSON MATERIAUX",
+"naf": "46.73A",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "428268023",
+"nom": "DISTRIBUTION CASINO FRANCE (DCF)",
+"naf": "47.11F",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "380622332",
+"nom": "ARMAND THIERY SAS (AT SAS)",
+"naf": "47.71Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "308895770",
+"nom": "SOGECA",
+"naf": "47.74Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "440283752",
+"nom": "CSF",
+"naf": "46.39B",
+"effectif": "53",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "330267691",
+"nom": "CHAUSSEA SAS",
+"naf": "47.72A",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "572141885",
+"nom": "DISTRIBUTION SANITAIRE CHAUFFAGE (D.S.C.)",
+"naf": "46.74B",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "492787957",
+"nom": "GRANDVISION FRANCE",
+"naf": "47.78A",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "389435215",
+"nom": "MAXI ZOO FRANCE",
+"naf": "47.76Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "379587900",
+"nom": "THOM",
+"naf": "47.77Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "542066238",
+"nom": "ETABLISSEMENTS NICOLAS",
+"naf": "47.25Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "824484653",
+"nom": "SONEPAR FRANCE DISTRIBUTION",
+"naf": "46.69A",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "808529184",
+"nom": "YVES ROCHER FRANCE (YVES ROCHER-SABON-DR PIERRE RICAUD)",
+"naf": "46.45Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "478725625",
+"nom": "GIFI MAG",
+"naf": "47.19B",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "309304616",
+"nom": "REXEL FRANCE (INOVEHA)",
+"naf": "46.69A",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "451489017",
+"nom": "GROUPE NOCIBE (NOCIBE)",
+"naf": "47.75Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "348674169",
+"nom": "MARIONNAUD LAFAYETTE",
+"naf": "47.75Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "319883344",
+"nom": "COMPTOIR ELECTRIQUE FRANCAIS (CEF)",
+"naf": "46.69A",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "322424342",
+"nom": "VETIR",
+"naf": "47.71Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "383706397",
+"nom": "FRANS BONHOMME",
+"naf": "46.73A",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "780130175",
+"nom": "SHELL FRANCE",
+"naf": "46.71Z",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "883628877",
+"nom": "PEGASE (PEGASE)",
+"naf": "47.71Z",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "443918776",
+"nom": "ZEEMAN TEXTIELSUPERS",
+"naf": "47.71Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "808636849",
+"nom": "CERTAS ENERGY FRANCE",
+"naf": "47.30Z",
+"effectif": "12",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "542034327",
+"nom": "BP FRANCE",
+"naf": "46.71Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "305154262",
+"nom": "JULES",
+"naf": "47.71Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "418096392",
+"nom": "MICROMANIA",
+"naf": "47.41Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "393712286",
+"nom": "SEPHORA",
+"naf": "47.75Z",
+"effectif": "52",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "685420606",
+"nom": "PROMOD",
+"naf": "47.71Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "500569405",
+"nom": "DECATHLON FRANCE",
+"naf": "47.64Z",
+"effectif": "53",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "423228915",
+"nom": "SONOVA AUDIOLOGICAL CARE FRANCE SAS",
+"naf": "47.74Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "531680445",
+"nom": "TOTALENERGIES MARKETING FRANCE",
+"naf": "46.71Z",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "478355753",
+"nom": "ETAM LINGERIE",
+"naf": "47.71Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "398110445",
+"nom": "OKAIDI",
+"naf": "47.71Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "306289307",
+"nom": "CROMOLOGY DISTRIBUTION",
+"naf": "46.73B",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "844431486",
+"nom": "NORMAL FRANCE",
+"naf": "47.19B",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "480470152",
+"nom": "NORAUTO FRANCE",
+"naf": "45.32Z",
+"effectif": "52",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "392527404",
+"nom": "EUROMASTER FRANCE",
+"naf": "45.31Z",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "668502966",
+"nom": "WURTH FRANCE",
+"naf": "46.74A",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "347926719",
+"nom": "KING JOUET (KING JOUET)",
+"naf": "47.65Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "342837416",
+"nom": "CLAIRE'S FRANCE (CLAIRE'S)",
+"naf": "47.78C",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "410409015",
+"nom": "AUCHAN SUPERMARCHE",
+"naf": "47.11D",
+"effectif": "52",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "414819409",
+"nom": "CONFORAMA FRANCE",
+"naf": "47.59A",
+"effectif": "52",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "552083297",
+"nom": "MONOPRIX EXPLOITATION, PAR ABREVIATION MPX",
+"naf": "47.11E",
+"effectif": "53",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "344103270",
+"nom": "KIABI EUROPE (KIABI)",
+"naf": "47.71Z",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "347538043",
+"nom": "AS 24",
+"naf": "46.71Z",
+"effectif": "22",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "722041860",
+"nom": "BUT INTERNATIONAL",
+"naf": "47.59A",
+"effectif": "52",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "515099562",
+"nom": "CALZEDONIA FRANCE",
+"naf": "47.71Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "582001707",
+"nom": "CAROLL INTERNATIONAL",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "343738266",
+"nom": "HAPPY CURL",
+"naf": "46.45Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 1
+},
+{
+"siren": "804544674",
+"nom": "RITUALS COSMETICS FRANCE SAS",
+"naf": "47.75Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "313334856",
+"nom": "CELIO FRANCE",
+"naf": "46.42Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "340292549",
+"nom": "LES HALLES BLACHERE BERNARD",
+"naf": "47.21Z",
+"effectif": "21",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "398979310",
+"nom": "H&M HENNES & MAURITZ",
+"naf": "47.71Z",
+"effectif": "52",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "320441108",
+"nom": "PUM",
+"naf": "46.69B",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "451321335",
+"nom": "CARREFOUR HYPERMARCHES",
+"naf": "47.11F",
+"effectif": "53",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "342948965",
+"nom": "DEVRED",
+"naf": "47.71Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "521795237",
+"nom": "KIKO FRANCE",
+"naf": "47.75Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "304318454",
+"nom": "BESSON CHAUSSURES",
+"naf": "47.72A",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "479960965",
+"nom": "IKKS RETAIL",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "383196656",
+"nom": "MAISONS DU MONDE FRANCE",
+"naf": "47.59A",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "428559967",
+"nom": "COURIR FRANCE (COURIR)",
+"naf": "47.72A",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "347384570",
+"nom": "BOULANGER",
+"naf": "47.54Z",
+"effectif": "52",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "969502004",
+"nom": "ENILIVE FRANCE SARL",
+"naf": "46.71Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "306916099",
+"nom": "ARGEDIS",
+"naf": "47.30Z",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "384560942",
+"nom": "LEROY MERLIN FRANCE",
+"naf": "47.52B",
+"effectif": "53",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "882808587",
+"nom": "NEWORCH",
+"naf": "47.71Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "410409460",
+"nom": "AUCHAN HYPERMARCHE",
+"naf": "47.11F",
+"effectif": "53",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "379243165",
+"nom": "SM AMIENS (SERGENT MAJOR)",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "434004198",
+"nom": "TEREVA",
+"naf": "46.74B",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 1
+},
+{
+"siren": "389632639",
+"nom": "TAPE A L'OEIL (TAO)",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "798019774",
+"nom": "CIGUSTO FRANCE",
+"naf": "47.78C",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 2
+},
+{
+"siren": "493318067",
+"nom": "ALDI MARCHE TOULOUSE",
+"naf": "47.11D",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "493983431",
+"nom": "CAFAN",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "327359980",
+"nom": "FEU VERT",
+"naf": "45.32Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "421363979",
+"nom": "SPEEDY FRANCE SAS",
+"naf": "45.32Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "311315329",
+"nom": "B&M FRANCE SAS (B&M)",
+"naf": "47.19A",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "338880180",
+"nom": "STOCK J BOUTIQUE JENNYFER",
+"naf": "47.71Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "317780062",
+"nom": "STOKOMANI",
+"naf": "47.71Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "601251614",
+"nom": "BOLLORE ENERGY",
+"naf": "46.71Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "421098088",
+"nom": "THIRIET MAGASINS",
+"naf": "47.11A",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "302474648",
+"nom": "NATURALIA FRANCE",
+"naf": "47.29Z",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "351837406",
+"nom": "ADOPT PARFUMS",
+"naf": "47.75Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "413873670",
+"nom": "CLEOR",
+"naf": "47.77Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "523885622",
+"nom": "BLEU LIBELLULE FRANCE",
+"naf": "47.75Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "803822360",
+"nom": "WKDA FRANCE",
+"naf": "45.11Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "311889877",
+"nom": "NOVI (NOVI)",
+"naf": "47.75Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "394479034",
+"nom": "XELLENT SAS (CONTITRADE FRANCE)",
+"naf": "45.32Z",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "351164488",
+"nom": "SPODIS SA (CHAUSPORT)",
+"naf": "47.72A",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "302475041",
+"nom": "STELLANTIS &YOU FRANCE SAS",
+"naf": "45.11Z",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "449127885",
+"nom": "JEFF DE BRUGES EXPLOITATION",
+"naf": "47.24Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "085580983",
+"nom": "PPG DISTRIBUTION (SKD)",
+"naf": "46.73B",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "477280846",
+"nom": "PROMOTION DU PRET A PORTER (PPP)",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 1
+},
+{
+"siren": "478356116",
+"nom": "UNDIZ",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "613650373",
+"nom": "CASA FRANCE",
+"naf": "47.59B",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "413557398",
+"nom": "ANIMALIS",
+"naf": "47.76Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "444600464",
+"nom": "MAISON 123",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "531162709",
+"nom": "PANDORA FRANCE",
+"naf": "47.77Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "399258516",
+"nom": "DELTA LINGERIE",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "382401867",
+"nom": "FOOT LOCKER FRANCE",
+"naf": "47.72A",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "451647903",
+"nom": "BRICO DEPOT",
+"naf": "47.52B",
+"effectif": "52",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "562920470",
+"nom": "LA MERIDIONALE DES BOIS ET MATERIAUX (MBM)",
+"naf": "46.73A",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "470500943",
+"nom": "TAPIS SAINT MACLOU (TSM)",
+"naf": "47.53Z",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "403259138",
+"nom": "MANGO FRANCE",
+"naf": "47.71Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "054800958",
+"nom": "RICHARDSON",
+"naf": "46.74B",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "343862652",
+"nom": "FRAIKIN FRANCE",
+"naf": "45.11Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "401375316",
+"nom": "KPARK",
+"naf": "47.99A",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "902716695",
+"nom": "CARCAFRANCIA (CARCAFRANCIA)",
+"naf": "47.42Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "422036905",
+"nom": "POLTRONESOFA 'FRANCE",
+"naf": "47.59A",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "558503355",
+"nom": "ROUGEGORGE LINGERIE",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "519780795",
+"nom": "SOCULTUR",
+"naf": "47.61Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "348991555",
+"nom": "ZARA FRANCE (ZARA FRANCE)",
+"naf": "47.71Z",
+"effectif": "52",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "821155272",
+"nom": "LE PETIT VAPOTEUR STORE",
+"naf": "47.78C",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "530422427",
+"nom": "JIMMY FAIRLY",
+"naf": "47.78A",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "812674836",
+"nom": "SUNGLASS HUT FRANCE",
+"naf": "47.78A",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "451678973",
+"nom": "CASTORAMA FRANCE",
+"naf": "47.52B",
+"effectif": "53",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "320955396",
+"nom": "RUBIX FRANCE",
+"naf": "46.69B",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "512412628",
+"nom": "L'OR EN CASH (OR EN CASH)",
+"naf": "46.72Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "444330641",
+"nom": "ALDI MARCHE (ALDI MARCHE)",
+"naf": "47.11D",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "433744539",
+"nom": "ELECTRO DEPOT FRANCE",
+"naf": "47.54Z",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "309706992",
+"nom": "GINGER",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "303376586",
+"nom": "DARTY GRAND EST (DARTY)",
+"naf": "47.54Z",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "306844622",
+"nom": "JARDILAND",
+"naf": "47.76Z",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 1
+},
+{
+"siren": "722620119",
+"nom": "FIRST STOP AYME",
+"naf": "45.31Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "475483319",
+"nom": "EPHIGEA",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "440948578",
+"nom": "CARTER-CASH",
+"naf": "45.32Z",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "389756487",
+"nom": "LOUIS PION SAS",
+"naf": "47.77Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "399315613",
+"nom": "METRO FRANCE",
+"naf": "46.39B",
+"effectif": "52",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "930144837",
+"nom": "MIGI NAF NAF",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "502010564",
+"nom": "BESTSELLER STORES FRANCE SAS",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "833590706",
+"nom": "CHAUSSURES ERAM",
+"naf": "47.72A",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "382456051",
+"nom": "CACHE CACHE",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "333202083",
+"nom": "DAMART",
+"naf": "47.91B",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "443061304",
+"nom": "MAGELLAN",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "055200984",
+"nom": "LARIVIERE",
+"naf": "46.73A",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "467200515",
+"nom": "PARTEDIS CHAUFFAGE SANITAIRE (PARTEDIS)",
+"naf": "46.74B",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "822949293",
+"nom": "ONLY STORES FRANCE",
+"naf": "47.71Z",
+"effectif": "31",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "554500199",
+"nom": "TOTALENERGIES PROXI SUD EST (T-PSE)",
+"naf": "46.71Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "056503097",
+"nom": "BMRA (POINT P AUVERGNE-RHONE-ALPES)",
+"naf": "46.73A",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "388868499",
+"nom": "BIMAG",
+"naf": "46.39B",
+"effectif": "31",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "552044992",
+"nom": "POMONA",
+"naf": "46.39B",
+"effectif": "52",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "323057083",
+"nom": "FOURNIER RETAIL",
+"naf": "47.59A",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "622028777",
+"nom": "VORWERK FRANCE",
+"naf": "47.99A",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "483884193",
+"nom": "LE PETIT SOUK",
+"naf": "47.78C",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "444329346",
+"nom": "ALDI BEAUNE",
+"naf": "47.11D",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "339949265",
+"nom": "TDU GROUP : TEXTILE & DECORATION UNITED (MERCERIE SAINT-PIERRE, TOTO TISSUS, TISSUS DES URSULES)",
+"naf": "47.51Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "971204052",
+"nom": "HILTI-FRANCE",
+"naf": "46.63Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "786920306",
+"nom": "CORA",
+"naf": "47.11F",
+"effectif": "53",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "752030221",
+"nom": "PDR-TEAM",
+"naf": "45.20A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "410146468",
+"nom": "PAULINE",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "814116794",
+"nom": "GD DISTRIBUTION",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "448334045",
+"nom": "MA FEE",
+"naf": "47.71Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "419487939",
+"nom": "GROUPE MONDIAL TISSUS GMT",
+"naf": "47.51Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "918857020",
+"nom": "TEDI DISTRIBUTION SAS",
+"naf": "47.11B",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "390398055",
+"nom": "BMCE",
+"naf": "46.73A",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "387919624",
+"nom": "STANDYR",
+"naf": "47.75Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "831208640",
+"nom": "LOVISA FRANCE (LOVISA)",
+"naf": "47.77Z",
+"effectif": "32",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "481854115",
+"nom": "BIJOU BRIGITTE - ACCESSOIRES DE MODE",
+"naf": "47.78C",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "490356102",
+"nom": "BLUE SARK",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "305291346",
+"nom": "SOCIETE NOUVELLE LA MAILLE SOUPLE",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "378702674",
+"nom": "NATURE ET DECOUVERTES SA (NATURE ET DECOUVERTES)",
+"naf": "47.19B",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "329681340",
+"nom": "FOUSSIER (FOUSSIER)",
+"naf": "46.74A",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "398330357",
+"nom": "CL DISTRIBUTION",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "441875473",
+"nom": "JACADI (JACADI)",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "662051275",
+"nom": "C & A FRANCE (C & A FRANCE) (C & A)",
+"naf": "47.71Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "421110198",
+"nom": "THIRIET DISTRIBUTION",
+"naf": "47.19B",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "389589375",
+"nom": "DISTRILAP",
+"naf": "46.13Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "482435898",
+"nom": "BZB",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "326019775",
+"nom": "DU PAREIL AU MEME (DPAM)",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "824190177",
+"nom": "MSFR",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "351438239",
+"nom": "COFIRHAD",
+"naf": "45.31Z",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "312212301",
+"nom": "RENAULT RETAIL GROUP",
+"naf": "45.11Z",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "312910557",
+"nom": "LES JARDINERIES DU SALEVE (BOTANIC)",
+"naf": "47.76Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "505393942",
+"nom": "HEMA FRANCE",
+"naf": "47.19B",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "342938107",
+"nom": "TRENOIS DECAMPS",
+"naf": "46.74A",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "777346099",
+"nom": "ASTURIENNE",
+"naf": "46.73A",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "431410299",
+"nom": "PRO-DUO FRANCE",
+"naf": "46.45Z",
+"effectif": "32",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "403324163",
+"nom": "HARMONIE MEDICAL SERVICE (VYV EQUIPEMENT MEDICAL)",
+"naf": "47.74Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "499921195",
+"nom": "GFDDV",
+"naf": "47.22Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "524335262",
+"nom": "TESLA FRANCE",
+"naf": "45.11Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "381292317",
+"nom": "FLUICONNECTO (FLUICONNECTO BY MANULI)",
+"naf": "46.69B",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "513750042",
+"nom": "CLERMONT DISTRIBUTION (SOLUSONS)",
+"naf": "47.74Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "514266675",
+"nom": "L'OPTICIEN AFFLELOU",
+"naf": "47.78A",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "085680049",
+"nom": "THEODORE MAISON DE PEINTURE (THEODORE MAISON DE PEINTURE)",
+"naf": "46.73B",
+"effectif": "31",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "455800284",
+"nom": "CODISUD",
+"naf": "47.11C",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "403522709",
+"nom": "SONEPAR CLIMATE",
+"naf": "46.74B",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "350283057",
+"nom": "ORIENTIS GOURMET",
+"naf": "47.29Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "319427316",
+"nom": "SANDRO ANDY",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "334473352",
+"nom": "RELAIS FNAC",
+"naf": "47.41Z",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "392843066",
+"nom": "SODIPRAM",
+"naf": "47.59A",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "382544310",
+"nom": "MAJE",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "983912700",
+"nom": "KERIA LIVING SHOPS",
+"naf": "47.59B",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "305522807",
+"nom": "SICA S.A. EUREA (EUREA) (EUREA)",
+"naf": "46.21Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "501505002",
+"nom": "INDIGO GALLERY",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "573750619",
+"nom": "COMMERCANT ALIMENTAIRE DE PROXIMITE SUD EXPLOITATION PAR ABREVIATION CAP SUD EXPLOITATION (CAP SUD EXPLOITATION)",
+"naf": "47.11C",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "316807015",
+"nom": "SYSCO FRANCE SAS",
+"naf": "46.39A",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "912892924",
+"nom": "SMYTHS TOYS FR",
+"naf": "47.65Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "529221079",
+"nom": "AKZO NOBEL DISTRIBUTION",
+"naf": "46.73B",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "443617725",
+"nom": "BERSHKA FRANCE (BERSHKA FRANCE)",
+"naf": "47.71Z",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "538712217",
+"nom": "MICROCOSME",
+"naf": "47.75Z",
+"effectif": "32",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "433513892",
+"nom": "CHRONODRIVE",
+"naf": "47.91A",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "493265284",
+"nom": "COMPAGNIE D'EXPLOITATION ET DE REPARTITION PHARMACEUTIQUE (CERP)",
+"naf": "46.46Z",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "351745724",
+"nom": "MEUBLES IKEA FRANCE",
+"naf": "47.59A",
+"effectif": "53",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "689800225",
+"nom": "BOCAGE (FRANCE ARNO)",
+"naf": "47.72A",
+"effectif": "31",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "321736324",
+"nom": "SO FRA DE",
+"naf": "47.71Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "332251875",
+"nom": "PYLONES",
+"naf": "47.59B",
+"effectif": "32",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "509180709",
+"nom": "ASDIA",
+"naf": "47.78C",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "397555327",
+"nom": "VERTBAUDET",
+"naf": "47.91B",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "338375454",
+"nom": "ERIC BOMPARD (ERIC BOMPARD)",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "304940471",
+"nom": "LOCAPHARM (LOCAPHARM)",
+"naf": "47.74Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "582137436",
+"nom": "PHOENIX OCP",
+"naf": "46.46Z",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "383359510",
+"nom": "REX ROTARY",
+"naf": "46.66Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "499454874",
+"nom": "KAPORAL",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "317097350",
+"nom": "M&L DISTRIBUTION (FRANCE) S.A.R.L.",
+"naf": "47.75Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "061501615",
+"nom": "LNTP-CHRISTAUD",
+"naf": "46.69B",
+"effectif": "31",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "351630009",
+"nom": "RETIF",
+"naf": "46.69C",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "403206964",
+"nom": "MAXIMO",
+"naf": "47.11A",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "350753125",
+"nom": "JDC",
+"naf": "46.66Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "827517277",
+"nom": "BIOTECH USA FRANCE",
+"naf": "47.29Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "408772101",
+"nom": "EURODIF",
+"naf": "47.51Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "421022997",
+"nom": "CYRILLUS",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "813023843",
+"nom": "AROMA-ZONE STORE",
+"naf": "47.78C",
+"effectif": "31",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "542106307",
+"nom": "MAUBOUSSIN",
+"naf": "47.77Z",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "421619594",
+"nom": "FATHER AND SONS (FATHER AND SONS)",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "433940061",
+"nom": "CEDIF",
+"naf": "47.78C",
+"effectif": "31",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "433830015",
+"nom": "QUINCAILLERIE ANGLES",
+"naf": "46.74A",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "433887759",
+"nom": "THEVENIN ET DUCROT AUTOROUTES SAS",
+"naf": "47.30Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "057812968",
+"nom": "DISTRIBUTION AMENAGEMENT ET ISOLATION (DAI)",
+"naf": "46.73A",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "332470244",
+"nom": "SOCIETE MENAGER EN DEFAUTS D'ASPECTS - DISTRIBUTION (M.D.A. DISTRIBUTION)",
+"naf": "47.54Z",
+"effectif": "31",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "480557149",
+"nom": "PULL & BEAR FRANCE",
+"naf": "47.71Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "554800268",
+"nom": "SEFI",
+"naf": "46.69B",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "475682480",
+"nom": "LINVOSGES",
+"naf": "47.91B",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "468500541",
+"nom": "DESCAMPS",
+"naf": "47.51Z",
+"effectif": "31",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "552014201",
+"nom": "SELECTA",
+"naf": "47.99B",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "503055436",
+"nom": "AM RETAIL",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "829887454",
+"nom": "GIFI 48",
+"naf": "47.19B",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "665950184",
+"nom": "SOCIETE INDUSTRIELLE DE L'OUEST DES PRODUITS ISOLANTS - OUEST ISOL",
+"naf": "46.73A",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "400089538",
+"nom": "CARRE BLANC BOUTIQUES",
+"naf": "47.51Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "325654713",
+"nom": "SOFINTHER (SOFINTHER)",
+"naf": "46.74B",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "887763993",
+"nom": "AFL PECHE",
+"naf": "47.64Z",
+"effectif": "31",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "385246640",
+"nom": "LE COMPTOIR IRLANDAIS",
+"naf": "47.25Z",
+"effectif": "31",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "895344448",
+"nom": "YN INVEST 2 (LA CHAISE LONGUE MAGASINS)",
+"naf": "47.78C",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "837894765",
+"nom": "SNIPES",
+"naf": "47.72A",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "904632312",
+"nom": "CSP COSMETICS",
+"naf": "47.75Z",
+"effectif": "31",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "398976415",
+"nom": "SARL SEBB (CARADOR)",
+"naf": "47.77Z",
+"effectif": "31",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "911878395",
+"nom": "FVMG",
+"naf": "47.11B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "344434253",
+"nom": "BEXLEY (BEXLEY SAS-CHAUSSURE.FR-BEXLEY.FR-BEXLEY.COM)",
+"naf": "47.72A",
+"effectif": "31",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "410882914",
+"nom": "GEOX FRANCE",
+"naf": "47.72A",
+"effectif": "31",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "380231316",
+"nom": "BERGERAT MONNOYEUR (BM)",
+"naf": "46.63Z",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "321691784",
+"nom": "GAMES WORKSHOP (GW)",
+"naf": "47.65Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "477982557",
+"nom": "COSMETIQUES DEVELOPPEMENT",
+"naf": "47.75Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "802542530",
+"nom": "CREATEUR DE SOMMEIL RETAIL",
+"naf": "47.59A",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "830060349",
+"nom": "CEDISPRIM",
+"naf": "47.21Z",
+"effectif": "21",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "421218132",
+"nom": "ALLIANCE HEALTHCARE REPARTITION (AHR)",
+"naf": "46.46Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "552130296",
+"nom": "GENERALE FRIGORIFIQUE (GFF)",
+"naf": "46.69B",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "508822665",
+"nom": "FAGUO",
+"naf": "46.42Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "955510029",
+"nom": "FIDUCIAL BUREAUTIQUE (BRUN-PASSOT ; SACI ; EDIMCO ; SACI FOURNITURES DE BUREAU; FIDUCIAL OFFICE SOLUTIONS ET FOS)",
+"naf": "46.49Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "348936386",
+"nom": "FENWICK-LINDE (FENWICK)",
+"naf": "46.69B",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "469500961",
+"nom": "ARCELORMITTAL DISTRIBUTION SOLUTIONS FRANCE",
+"naf": "46.72Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "530616127",
+"nom": "ENYOM DISTRIBUTION (SIZE FACTORY)",
+"naf": "47.71Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "480430875",
+"nom": "LUSH FRANCE",
+"naf": "47.75Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "439289265",
+"nom": "ARAMIS",
+"naf": "45.11Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "491077020",
+"nom": "ROC FRANCE",
+"naf": "47.11B",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "353238520",
+"nom": "VF J FRANCE (NAPAPIJRI - KIPLING - THE NORTH FACE - ALTRA)",
+"naf": "46.42Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "413766981",
+"nom": "HOMEPERF (HOMEPERF HOPITAL ET DOMICILE)",
+"naf": "46.46Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "489972166",
+"nom": "STRADIVARIUS FRANCE (STRADIVARIUS)",
+"naf": "47.71Z",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "311274773",
+"nom": "ARGEL SUD EST",
+"naf": "47.11A",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "980733224",
+"nom": "DISTRIMF",
+"naf": "47.11B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "453452013",
+"nom": "TODD GT",
+"naf": "45.31Z",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "351572888",
+"nom": "SODIAAL UNION (SODIAAL)",
+"naf": "46.33Z",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "452454440",
+"nom": "FITNESSBOUTIQUE FRANCE (FB FRANCE)",
+"naf": "47.64Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "804354264",
+"nom": "APM FRANCE",
+"naf": "47.77Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "902067669",
+"nom": "NGDFR",
+"naf": "47.22Z",
+"effectif": "31",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "950425249",
+"nom": "APRIL (PARFUMERIE ATHENAIS ESPACE BEAUTE SAS)",
+"naf": "47.75Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "975420217",
+"nom": "ETABLISSEMENTS LAGARDE",
+"naf": "46.71Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "806120788",
+"nom": "ALLIANCE NEGOCE",
+"naf": "46.21Z",
+"effectif": "21",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "332564954",
+"nom": "MABEO INDUSTRIES",
+"naf": "46.69B",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "420809923",
+"nom": "BRICOMAN (TECNOMAT)",
+"naf": "47.52B",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "378244255",
+"nom": "STANDARD",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "322250580",
+"nom": "SA DAFY MOTO",
+"naf": "45.40Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "383837473",
+"nom": "FRITEC",
+"naf": "46.69C",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "910733120",
+"nom": "LACADOPT",
+"naf": "47.75Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "402327597",
+"nom": "MATY",
+"naf": "47.77Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "394486302",
+"nom": "UCAL NATURE ET JARDIN",
+"naf": "47.76Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "812892164",
+"nom": "LES BOUGIES DE CHARROUX",
+"naf": "47.78C",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "408772960",
+"nom": "GROUPE CYBERTEK (GROUPE CYBERTEK-CYBERTEK-GROSBILL-PICATA-DOODEAL-CYBERTEK PRO-GROSBILL PRO) (CYBERTEK)",
+"naf": "46.51Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "495361602",
+"nom": "LOGISTA FRANCE",
+"naf": "46.35Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "844494203",
+"nom": "NEOMARCHE",
+"naf": "47.59A",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "812533545",
+"nom": "TOOSTORES R1",
+"naf": "47.72A",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "396720310",
+"nom": "COMTESSE DU BARRY (COMTESSE DU BARRY)",
+"naf": "47.22Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "353271067",
+"nom": "EUROFEU SOLUTIONS (EUROFEU SOLUTIONS)",
+"naf": "46.69B",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "320387483",
+"nom": "OLYS (BIMP INFORMATIQUE - BIMP - BIMP.PRO)",
+"naf": "46.51Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "349869594",
+"nom": "CAPUCE",
+"naf": "47.72A",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "321774150",
+"nom": "AURILIS GROUP",
+"naf": "45.31Z",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "302135413",
+"nom": "RENAUD SA",
+"naf": "46.69C",
+"effectif": "31",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "410620520",
+"nom": "DAVIMAR",
+"naf": "47.71Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "776056467",
+"nom": "UNION DES GROUPEMENTS D'ACHATS PUBLICS (UGAP) (UGAP)",
+"naf": "46.19A",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "793405275",
+"nom": "LUDIVINE PASSION",
+"naf": "47.72B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "313680191",
+"nom": "ROLESCO",
+"naf": "46.69C",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "957503931",
+"nom": "MAGASINS GALERIES LAFAYETTE (MGL)",
+"naf": "47.71Z",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "967505751",
+"nom": "DECOR HEYTENS FRANCE (HEYTENS) (HPP)",
+"naf": "46.19A",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "302135256",
+"nom": "TECHNISYNTHESE",
+"naf": "46.42Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "424821221",
+"nom": "ETABLISSEMENTS DESCOURS ET CABAUD RHONE ALPES AUVERGNE",
+"naf": "46.74A",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "404471864",
+"nom": "DEDISSUD (DECATHLON ESSENTIEL +)",
+"naf": "47.64Z",
+"effectif": "31",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "477180186",
+"nom": "LA REDOUTE (REDOUTE FRANCE)",
+"naf": "47.91A",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "385006234",
+"nom": "PRO A PRO",
+"naf": "46.39B",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "521510966",
+"nom": "G & C FRANCE",
+"naf": "46.72Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "319416939",
+"nom": "ETABLISSEMENTS MICHAUD ET CHAILLY",
+"naf": "46.69B",
+"effectif": "31",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "440645950",
+"nom": "PROXIEL",
+"naf": "46.21Z",
+"effectif": "21",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "487663502",
+"nom": "NATURHOUSE (NATURHOUSE)",
+"naf": "46.38B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "300300290",
+"nom": "FLUIDRA COMMERCIAL FRANCE",
+"naf": "46.73B",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 1
+},
+{
+"siren": "491371928",
+"nom": "LA CURE GOURMANDE MAGASINS (CGM)",
+"naf": "47.24Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "055201123",
+"nom": "PARTEDIS BOIS MATERIAUX",
+"naf": "46.73A",
+"effectif": "31",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "889637450",
+"nom": "BEE DISTRIBUTION",
+"naf": "47.75Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "433159290",
+"nom": "AGRO SERVICE 2000",
+"naf": "46.61Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 4
+},
+{
+"siren": "932704109",
+"nom": "SASOA",
+"naf": "47.74Z",
+"effectif": "12",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "378006027",
+"nom": "FRANCE AIR",
+"naf": "46.69B",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "480111525",
+"nom": "SAFETY - KLEEN FRANCE",
+"naf": "46.69B",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "368500815",
+"nom": "SOC COFFEA",
+"naf": "47.29Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "936380062",
+"nom": "PEINTURES MAESTRIA",
+"naf": "46.73B",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "388301988",
+"nom": "ESLC SERVICES",
+"naf": "46.71Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "327127247",
+"nom": "GPDIS FRANCE (SEEB)",
+"naf": "46.43Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "725620751",
+"nom": "COMPTOIR GENERAL FERS ET QUINCAILLERIE (CGFQ)",
+"naf": "46.74B",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "709801781",
+"nom": "BRENNTAG SA",
+"naf": "46.75Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "303656375",
+"nom": "PERNOD RICARD FRANCE (LILLET FRERES)",
+"naf": "46.34Z",
+"effectif": "42",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "494396468",
+"nom": "DPHW",
+"naf": "47.71Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "452441918",
+"nom": "EURL MARIANO AUX CAVES DU PORTUGAL 33",
+"naf": "46.38A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "379992282",
+"nom": "AGRILEADER",
+"naf": "46.21Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "398335257",
+"nom": "SAS TEXTILES ET CREATIONS PRODUCTION (SYLVIE THIRIEZ)",
+"naf": "47.51Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "548501907",
+"nom": "AIR PRODUCTS",
+"naf": "46.75Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "515020345",
+"nom": "CONFORT DECOR",
+"naf": "47.59A",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "404066524",
+"nom": "FRANCE ACHAT INTERNATIONAL",
+"naf": "46.90Z",
+"effectif": "31",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "421529710",
+"nom": "IMPERIAL CLASSIC DIFFUSION (ICD)",
+"naf": "47.71Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "478780844",
+"nom": "CLAAS RESEAU AGRICOLE",
+"naf": "46.61Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "378619209",
+"nom": "XPO MAINTENANCE FRANCE",
+"naf": "45.20B",
+"effectif": "22",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "310455043",
+"nom": "FRANCE BOISSONS RHONE ALPES",
+"naf": "46.34Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "572126043",
+"nom": "ANTARGAZ",
+"naf": "46.71Z",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "572058790",
+"nom": "LISSAC ENSEIGNE",
+"naf": "47.78A",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "515480028",
+"nom": "SOVAL",
+"naf": "46.69C",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "572044808",
+"nom": "LMS SA",
+"naf": "46.73B",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "499921732",
+"nom": "PMD",
+"naf": "47.22Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "841292857",
+"nom": "SICAREV COOP",
+"naf": "46.23Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "442278453",
+"nom": "RG FRANCE",
+"naf": "46.69B",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "432317980",
+"nom": "SON VIDEO DISTRIBUTION (SON-VIDEO.COM)",
+"naf": "47.91B",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "780154019",
+"nom": "DC PLASTIQUES (HYDRALIANS DC PLASTIQUES)",
+"naf": "46.69B",
+"effectif": "22",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "383916640",
+"nom": "GATARD",
+"naf": "47.52B",
+"effectif": "31",
+"categorie": "PME",
+"annonces": 1
+},
+{
+"siren": "542079355",
+"nom": "LA BOVIDA SA",
+"naf": "46.69C",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "428193726",
+"nom": "D'MEDICA",
+"naf": "46.46Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "344335369",
+"nom": "D 2 D (D2D)",
+"naf": "47.53Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "503823783",
+"nom": "SOCIETE DE DEVELOPPEMENT DE VEHICULES DE LOISIRS (SODEV)",
+"naf": "45.11Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "640501524",
+"nom": "LECHEVALIER",
+"naf": "46.69B",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "775618945",
+"nom": "4MURS",
+"naf": "47.53Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "444964191",
+"nom": "MCDA",
+"naf": "46.61Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "954503439",
+"nom": "SCHNEIDER ELECTRIC INDUSTRIES SAS",
+"naf": "46.69A",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "330338013",
+"nom": "SUNCLEAR",
+"naf": "46.73A",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "803519800",
+"nom": "TRANE FRANCE SAS",
+"naf": "46.69C",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "484934286",
+"nom": "DIDAL",
+"naf": "47.72B",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "305025918",
+"nom": "ALTEMA EST (ALTEMA)",
+"naf": "46.69B",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "409865144",
+"nom": "ALTEMA NORD (ALTEMA)",
+"naf": "46.69B",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "902518554",
+"nom": "JEWEL (GOLDENSHOP.FR)",
+"naf": "46.72Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "352645501",
+"nom": "KDI (HUBXML KDI// HUBXML DEV KDI// HUBXML INT KDI)",
+"naf": "46.72Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "424982650",
+"nom": "SCC FRANCE (SCC. SCC DIRECT. SCC EXCHANGE. SCC STORE)",
+"naf": "46.51Z",
+"effectif": "51",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "450896824",
+"nom": "BENETTON GROUP S.R.L",
+"naf": "47.71Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "824296990",
+"nom": "IDK DEV 3",
+"naf": "47.71Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "827457052",
+"nom": "DISTRICLOS (DISTRICLOS)",
+"naf": "46.74A",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "388803223",
+"nom": "SARL OTAGO",
+"naf": "47.71Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "501602916",
+"nom": "ABERCROMBIE & FITCH (FRANCE) SAS",
+"naf": "47.71Z",
+"effectif": "32",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "392370045",
+"nom": "LAVOREL",
+"naf": "47.72A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "313525578",
+"nom": "ETABLISSEMENTS JEUDY-AGRICULTURE SERVICE",
+"naf": "46.21Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "916521099",
+"nom": "WEISHAUPT (WEISHAUPT)",
+"naf": "46.74B",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "390461440",
+"nom": "SOROFI (SOROFI / PROADIS / EYCHENNE / EUROPE 2000)",
+"naf": "46.74B",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "400165635",
+"nom": "SPRINGFIELD FRANCE (SPRINGFIELD)",
+"naf": "47.71Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "997536818",
+"nom": "MIDAS FRANCE",
+"naf": "45.20A",
+"effectif": "22",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "652031857",
+"nom": "HEWLETT-PACKARD FRANCE",
+"naf": "46.51Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "316643170",
+"nom": "JOTT MARSEILLE (CHARLES CHEVIGNON)",
+"naf": "47.71Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "450246517",
+"nom": "RANGER",
+"naf": "47.99A",
+"effectif": "31",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "350093704",
+"nom": "VIDELIO",
+"naf": "46.52Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "352774095",
+"nom": "AMAGRI",
+"naf": "46.61Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "515339554",
+"nom": "SAVEURS D'ANTOINE",
+"naf": "46.32B",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "549850253",
+"nom": "FICHET SECURITY SOLUTIONS FRANCE",
+"naf": "46.69C",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "450745039",
+"nom": "AD POIDS LOURDS CENTRE EST",
+"naf": "45.31Z",
+"effectif": "22",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "511238396",
+"nom": "SO'REST",
+"naf": "47.29Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "406680314",
+"nom": "BRICORAMA FRANCE",
+"naf": "47.52B",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "712063759",
+"nom": "HAGER SAS",
+"naf": "46.69A",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "412477994",
+"nom": "BOUTIQUES GD",
+"naf": "47.59B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "447649922",
+"nom": "CHOYO",
+"naf": "47.71Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "491498291",
+"nom": "INTS FRANCE",
+"naf": "47.71Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "716420484",
+"nom": "UNION MODERNE DE DISTRIBUTION - UMODIS (UMODIS)",
+"naf": "47.11C",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "801172545",
+"nom": "TIGER STORES FRANCE",
+"naf": "47.19B",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "390471985",
+"nom": "HENRY SCHEIN FRANCE SCA",
+"naf": "46.46Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "752978999",
+"nom": "AURELEC",
+"naf": "46.69A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "819807652",
+"nom": "SO'GERCENTRE",
+"naf": "47.11B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "542015516",
+"nom": "DUFRY FRANCE SA",
+"naf": "47.78C",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "378186787",
+"nom": "HORIS (HMI)",
+"naf": "46.69B",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "493803308",
+"nom": "FRANCE DEBOSSELAGE (FRANCE DEBOSSELAGE)",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "521478750",
+"nom": "CARTAPLAC",
+"naf": "45.32Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "319438321",
+"nom": "OUTILLAGE DE ST ETIENNE",
+"naf": "47.89Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "948417290",
+"nom": "SODIGE OUEST",
+"naf": "47.11B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "839608775",
+"nom": "BERTRAND RETAIL NORD OUEST",
+"naf": "47.29Z",
+"effectif": "11",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "528583065",
+"nom": "FEDER UNION DE COOPERATIVES AGRICOLES",
+"naf": "46.23Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "478721707",
+"nom": "GIFI DIFFUSION",
+"naf": "46.90Z",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "513175810",
+"nom": "VAL'LIMAGNE.COOP",
+"naf": "46.21Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "520435009",
+"nom": "A PLUS ENERGIES",
+"naf": "46.69A",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "917220832",
+"nom": "LEITZ SARL",
+"naf": "46.69B",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "833140049",
+"nom": "LE COIN DES BARONS (LE COIN DES BARONS)",
+"naf": "47.78C",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "865200075",
+"nom": "AUVERGNE MATERIAUX",
+"naf": "46.73A",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 1
+},
+{
+"siren": "752526178",
+"nom": "LEGO BRAND RETAIL SAS",
+"naf": "47.65Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "482845476",
+"nom": "NATURA'LIS",
+"naf": "46.75Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "488325192",
+"nom": "EXADIS (D N P A)",
+"naf": "45.31Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "775709637",
+"nom": "TERRA LACTA (GLAC)",
+"naf": "46.33Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "383463718",
+"nom": "KOMATSU FRANCE",
+"naf": "46.63Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "833541048",
+"nom": "SABA (A L'OMBRE DES MARQUES)",
+"naf": "47.71Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "890396336",
+"nom": "VEYNAT GARAGE",
+"naf": "45.20B",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "479621625",
+"nom": "COUTELLERIE ET CASSEROLERIE (COUTELLERIE ET CASSEROLERIE)",
+"naf": "47.59B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "955513445",
+"nom": "BENELYON",
+"naf": "47.71Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "502309446",
+"nom": "OPTICAL CONSULTING",
+"naf": "47.78A",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "411298466",
+"nom": "SOCIETE DE DIFFUSION FLORALE, EN ABREGE SODIF (SODIF)",
+"naf": "46.22Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "330097395",
+"nom": "TCEM",
+"naf": "46.66Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "448360131",
+"nom": "H.M.S. (MMS)",
+"naf": "45.11Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "949726277",
+"nom": "DISTRICHAZ",
+"naf": "47.19B",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "382651438",
+"nom": "FEDER ELEVAGE",
+"naf": "46.23Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "920132958",
+"nom": "JFP & ASSOCIES",
+"naf": "47.22Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "734500358",
+"nom": "ASTIC EMBALLAGE",
+"naf": "46.76Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "857200521",
+"nom": "CENTRE SPECIALITES PHARMACEUTIQUES (MOVIANTO) (CSP)",
+"naf": "46.46Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "487739930",
+"nom": "GLOBAL DISTRIBUTION",
+"naf": "45.31Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "350490074",
+"nom": "FRANCE DETECTION SERVICE (FDS)",
+"naf": "46.69C",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "968504936",
+"nom": "ALMET",
+"naf": "46.72Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "493415095",
+"nom": "ORCEYRE",
+"naf": "46.71Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "328347927",
+"nom": "RADIOTEL AUVERGNE",
+"naf": "47.42Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "302477500",
+"nom": "REPUBLIQUE AUTOS",
+"naf": "45.11Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "377714449",
+"nom": "KRILL",
+"naf": "46.39B",
+"effectif": "22",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "733680011",
+"nom": "PERRET RHONE ALPES",
+"naf": "46.75Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "922284500",
+"nom": "SHENZHEN BY AUTOSPHERE (GROUPE AUTOSPHERE)",
+"naf": "45.11Z",
+"effectif": "11",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "808872444",
+"nom": "CARLES DIFFUSION FUNERAIRE (C.D.F)",
+"naf": "46.18Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "451690085",
+"nom": "SINGER FRANCE",
+"naf": "46.43Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "692037021",
+"nom": "DESIGNA FRANCE",
+"naf": "46.18Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "057502148",
+"nom": "ETABLISSEMENTS PAYANT",
+"naf": "46.63Z",
+"effectif": "31",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "660800798",
+"nom": "LA CHAUSSERIA",
+"naf": "47.72A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "328988001",
+"nom": "MIROGLIO FRANCE",
+"naf": "47.71Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "489024513",
+"nom": "EDMA",
+"naf": "47.19B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "562068155",
+"nom": "TK ACCELIS SUPPLY CHAIN SOLUTIONS FRANCE",
+"naf": "46.72Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "478862378",
+"nom": "THES DE LA BAS",
+"naf": "47.29Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "478370976",
+"nom": "RCLEV",
+"naf": "47.59B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "483444501",
+"nom": "ARTEIS DEVELOPPEMENT",
+"naf": "47.78C",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "312195993",
+"nom": "ROUCHY",
+"naf": "46.73A",
+"effectif": "31",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "382177335",
+"nom": "BOUCHERIES J'M (B.J.M BOUCHERIE-CHARCUTERIES-BOUCHER)",
+"naf": "47.22Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "334806502",
+"nom": "HYTECK (HYTECK SA)",
+"naf": "46.75Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "652050832",
+"nom": "NATALYS",
+"naf": "47.71Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "810990259",
+"nom": "HACO",
+"naf": "46.45Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "327356853",
+"nom": "ROCKWELL AUTOMATION SAS",
+"naf": "46.52Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "790644165",
+"nom": "SAIZ",
+"naf": "47.78A",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "305177545",
+"nom": "RECAM SONOFADEX (FRANCE AUTO PIECES - FRANCE VOITURE)",
+"naf": "45.32Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "431589894",
+"nom": "WESTERDORF IMPORT-EXPORT",
+"naf": "47.71Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "810794800",
+"nom": "SIEMENS HEALTHCARE SAS",
+"naf": "46.46Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "348439357",
+"nom": "SOCIETE CAILLOT",
+"naf": "46.69A",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "311531776",
+"nom": "MAXICOFFEE SOLUTIONS ARA (DALTYS RHONE-ALPES CENTRE)",
+"naf": "47.99B",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "341801140",
+"nom": "PRO COLOR",
+"naf": "46.73B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "814496329",
+"nom": "SNOW PRO",
+"naf": "47.64Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "343332102",
+"nom": "F.SEGURET",
+"naf": "46.73B",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "328062286",
+"nom": "LA CANADIENNE (LA CANADIENNE)",
+"naf": "47.71Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "422264697",
+"nom": "S.L DISTRIBUTION",
+"naf": "47.71Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "694500315",
+"nom": "SAIMLEASE",
+"naf": "46.69B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "342738853",
+"nom": "AUVERGNE PROVENCE",
+"naf": "47.21Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "814229027",
+"nom": "PRIMADONA FRANCE",
+"naf": "47.71Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "323549949",
+"nom": "CAVE MAYETOISE BARTASSOT",
+"naf": "47.25Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "385230560",
+"nom": "QS. T",
+"naf": "47.78A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "519013213",
+"nom": "RADIOTEL ENTREPRISES",
+"naf": "46.52Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "309114114",
+"nom": "MATERIAUX DUFRANCAIS",
+"naf": "46.73A",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "412912453",
+"nom": "AUDEBERT BOISSONS (SAS)",
+"naf": "46.34Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "449678861",
+"nom": "GROUPE TOMEL (GROUPE TOMEL)",
+"naf": "46.69B",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "391855780",
+"nom": "M.C.F.",
+"naf": "46.73A",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "876580077",
+"nom": "LABORATOIRES DE BIOLOGIE VEGETALE YVES ROCHER (GROUPE ROCHER - YVES ROCHER) (LBVYR)",
+"naf": "47.75Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "751681586",
+"nom": "IRISOLARIS CONSTRUCTION",
+"naf": "46.18Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "652051830",
+"nom": "CENPAC",
+"naf": "46.76Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "410998447",
+"nom": "J.L.M.DECO",
+"naf": "46.73B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "442133278",
+"nom": "KITCHEN ACADEMY",
+"naf": "47.59B",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "433682143",
+"nom": "SIGESS",
+"naf": "47.30Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "754045367",
+"nom": "JD CLERCLOP (CLOPINETTE)",
+"naf": "47.78C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "523165868",
+"nom": "DACTYL BURO AMENAGEMENT",
+"naf": "46.65Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "812329779",
+"nom": "LOIRE ASSISTANCE SANTE (SUIVIESANTE)",
+"naf": "47.74Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "826480105",
+"nom": "ETABLISSEMENTS VIALLEIX",
+"naf": "46.73A",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "824320584",
+"nom": "AUTOSPHERE CENTER (HAVO)",
+"naf": "45.11Z",
+"effectif": "21",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "391316148",
+"nom": "MARVIER OPTICIEN",
+"naf": "47.78A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "410349070",
+"nom": "NOVARTIS PHARMA SAS",
+"naf": "46.46Z",
+"effectif": "51",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "802348532",
+"nom": "OFFLOAD",
+"naf": "47.41Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "483079851",
+"nom": "MANGANELLI TECHNOLOGY",
+"naf": "46.52Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "813679065",
+"nom": "TRUCKS SERVICES ET DISTRIBUTION",
+"naf": "45.19Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "442408142",
+"nom": "SARL CHOUVY APPRO 63",
+"naf": "46.21Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "305662058",
+"nom": "ETABLISSEMENTS DUMONTAUX PERE ET FILS",
+"naf": "46.61Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "792170342",
+"nom": "NOUVELLES ENERGIES DISTRIBUTION (NED)",
+"naf": "46.90Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "448009738",
+"nom": "TAYLUX",
+"naf": "46.69B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "413176033",
+"nom": "AUCHAN E-COMMERCE FRANCE",
+"naf": "47.91A",
+"effectif": "31",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "408769131",
+"nom": "ZICOM (ACR BY ZICOM)",
+"naf": "46.52Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "333327633",
+"nom": "RESO LPI (LPI)",
+"naf": "46.73A",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "829637461",
+"nom": "FABRIQUE DE STYLES",
+"naf": "47.91A",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "352742282",
+"nom": "SOCIETE LAITIERE DISCHAMP",
+"naf": "46.33Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "851600262",
+"nom": "VAPO RETAIL",
+"naf": "47.78C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "775632797",
+"nom": "NOUVELLE BROSSERIE AUVERGNATE (NBA)",
+"naf": "46.69B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "789975463",
+"nom": "SOGEMAT ENERGIES",
+"naf": "47.30Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "453686008",
+"nom": "3 BAIES.COM",
+"naf": "46.13Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "331455691",
+"nom": "LYPSIS",
+"naf": "46.69B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "517804720",
+"nom": "LOMATIC SERVICES",
+"naf": "45.20A",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "493466445",
+"nom": "ASSISTANCE PHARMACEUTIQUE",
+"naf": "47.74Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "946250982",
+"nom": "ENDRESS + HAUSER FRANCE SASU",
+"naf": "46.69B",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "380621003",
+"nom": "FRAMATEQ RHONE ALPES",
+"naf": "46.63Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "330139403",
+"nom": "GOODYEAR FRANCE (4FLEET GROUP)",
+"naf": "45.31Z",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "838965119",
+"nom": "TRIDENT CONSEILS",
+"naf": "46.51Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "863200549",
+"nom": "CETIB (CETIB-PORTRON PORTRON)",
+"naf": "46.69B",
+"effectif": "21",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "411012107",
+"nom": "FORESTA",
+"naf": "46.69B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "751795816",
+"nom": "SEJUST",
+"naf": "47.24Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "305817983",
+"nom": "LEVIAT",
+"naf": "46.73A",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "340952621",
+"nom": "GABRIEL",
+"naf": "46.73A",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "819035254",
+"nom": "A&L STORE",
+"naf": "47.78C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "868200858",
+"nom": "BOULARD VERDIER SA",
+"naf": "46.73A",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "532839941",
+"nom": "EXTRACEPES",
+"naf": "46.38B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "914102447",
+"nom": "BE GREEN SOLAR",
+"naf": "46.52Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "832610661",
+"nom": "S3N",
+"naf": "47.71Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "528711641",
+"nom": "PABLOSO (LE MONDE DU MACARON)",
+"naf": "47.29Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "395880222",
+"nom": "PAUL DISCHAMP",
+"naf": "46.33Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "327684858",
+"nom": "MAISON VACHER",
+"naf": "46.61Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "326834256",
+"nom": "SODICO (SODICO)",
+"naf": "46.74B",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "531901031",
+"nom": "NLCL",
+"naf": "47.76Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "324274281",
+"nom": "C2A COOPERATIVE ARTISANALE D'ACHATS (C2A)",
+"naf": "46.74B",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "382853802",
+"nom": "L ALSACIENNE DE GASTRONOMIE",
+"naf": "47.22Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "301897708",
+"nom": "S.D.M. (SODIMI)",
+"naf": "46.69B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "327357570",
+"nom": "EXPE SPELEMAT",
+"naf": "47.91B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "313523839",
+"nom": "SOC FRANCAISE JUDO ARTS MARTIAUX",
+"naf": "46.42Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "313014805",
+"nom": "ETABLISSEMENTS BERT",
+"naf": "47.71Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "345029474",
+"nom": "BAZALP",
+"naf": "47.59B",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "351748116",
+"nom": "PLASSARD",
+"naf": "46.41Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "975721739",
+"nom": "ABCIS AUVERGNE BY AUTOSPHERE (GROUPE AUTOSPHERE)",
+"naf": "45.11Z",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "330136771",
+"nom": "GEST MAG",
+"naf": "46.66Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "501030951",
+"nom": "SALSA FRANCE",
+"naf": "47.71Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "520391525",
+"nom": "EPO",
+"naf": "47.62Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "523735579",
+"nom": "PIERRE GUILLAUME DIFFUSION",
+"naf": "46.45Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "528911555",
+"nom": "SNOW PARADISE",
+"naf": "47.64Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "886750108",
+"nom": "ETABLISSEMENTS PROTIERE",
+"naf": "45.11Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "321591745",
+"nom": "SEHCOR GROUPE (THERMI SERVICE / SEHCOR / NERGINOV)",
+"naf": "46.74B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "435203450",
+"nom": "TOPOCENTER",
+"naf": "46.52Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "440789683",
+"nom": "ESPACE AUTOMOBILE D'AUVERGNE",
+"naf": "45.11Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "322790262",
+"nom": "PAPUT BOISSONS ROANNE",
+"naf": "46.34Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "340721711",
+"nom": "C - BOUTIQUES 1",
+"naf": "47.72B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "443485719",
+"nom": "TERAMAT",
+"naf": "46.63Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "451606503",
+"nom": "OXYLIO",
+"naf": "45.11Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "819156373",
+"nom": "PYRUS",
+"naf": "47.71Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "401224415",
+"nom": "SIGMA NET SANTE",
+"naf": "46.46Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "400988424",
+"nom": "ALTOP",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "866200546",
+"nom": "CONDICHEF (BASMAISON)",
+"naf": "46.31Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "586450025",
+"nom": "VELAY DIESEL",
+"naf": "45.31Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "572059145",
+"nom": "RAND FRERES",
+"naf": "46.49Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "803460963",
+"nom": "CCV 35",
+"naf": "47.71Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "921503363",
+"nom": "GLR AUVERGNE DIFFUSION",
+"naf": "47.11B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "920227360",
+"nom": "AUDIOPTIQUE BRIVADOISE",
+"naf": "47.78A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "322075821",
+"nom": "HORLOGERIE BIJOUTERIE CHEMINADE ET FILS",
+"naf": "47.77Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "422925669",
+"nom": "DPCS",
+"naf": "47.77Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "424747657",
+"nom": "C.LEBRETON",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "495362865",
+"nom": "LAC ET VOLCAN",
+"naf": "47.19B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "495406308",
+"nom": "SEGURET AUVERGNE",
+"naf": "46.73B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "350966867",
+"nom": "LA TABLE DE LIMOGES",
+"naf": "47.59B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "494798333",
+"nom": "BIKE TO BUSINESS",
+"naf": "45.40Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "321761686",
+"nom": "CENTRE ETOILE AUTOMOBILES (CEA)",
+"naf": "45.11Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "788572113",
+"nom": "ETELLIN MENUISERIES",
+"naf": "46.73A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "798273439",
+"nom": "H2C",
+"naf": "46.38B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "562077735",
+"nom": "COMPAGNIE HOBART SA",
+"naf": "46.69C",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "750929432",
+"nom": "REBATET",
+"naf": "47.21Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "349773697",
+"nom": "GROUPE SALMON ARC EN CIEL (GSA)",
+"naf": "46.42Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "389211319",
+"nom": "SA MANLIM",
+"naf": "47.71Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "392600458",
+"nom": "JARDIVERT",
+"naf": "47.76Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "848914123",
+"nom": "LE CERCLE DES PRODUCTEURS (LE CERCLE DES PRODUCTEURS)",
+"naf": "47.21Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "857200885",
+"nom": "LABELIANS",
+"naf": "46.46Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "857201453",
+"nom": "BOYER MOTOCULTURE",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "405318809",
+"nom": "ETABLISSEMENTS GILLES LAYES",
+"naf": "47.52A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "750973612",
+"nom": "COFFRATECH EQUIPEMENTS",
+"naf": "46.63Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "320279540",
+"nom": "SOCIETE DU GARAGE DUGAT",
+"naf": "45.11Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "326258324",
+"nom": "COMPTOIR DE MATERIEL SA",
+"naf": "46.63Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "915450142",
+"nom": "LE RALLYE SPORTS",
+"naf": "47.64Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "311932743",
+"nom": "ETABLISSEMENTS ONDET ET FILS (BRASSERIE DES MONTS D'AUVERGNE)",
+"naf": "46.71Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "431393172",
+"nom": "FC CARROSSERIE",
+"naf": "45.20A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "319850830",
+"nom": "ODYSSEUS PARISIENNE",
+"naf": "47.75Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "389571647",
+"nom": "ARVERNE AUTOMOBILES",
+"naf": "45.11Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "350776589",
+"nom": "DIFFUSION ROSICRUCIENNE D R C",
+"naf": "47.91B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "381745991",
+"nom": "LABORATOIRE LESCUYER",
+"naf": "47.91B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "380321711",
+"nom": "SOC DES GRANDS GARAGES D AUVERGNE",
+"naf": "45.11Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "382946879",
+"nom": "DOMES PHARMA",
+"naf": "46.46Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 3
+},
+{
+"siren": "829336890",
+"nom": "LES GONES L.A.",
+"naf": "47.61Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "351301502",
+"nom": "SEGUIN AUVERGNE",
+"naf": "47.52A",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "385015359",
+"nom": "RAYNAL",
+"naf": "46.73A",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "520579335",
+"nom": "MACH 10",
+"naf": "46.63Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "412119208",
+"nom": "PGDIS.PAPETIQUE",
+"naf": "46.49Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "402640270",
+"nom": "A.C.C.F.",
+"naf": "46.52Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "311383145",
+"nom": "ETABLISSEMENTS GUILLON",
+"naf": "46.73A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "778492009",
+"nom": "CENTRE DE MATERIEL GENERAL (CMG)",
+"naf": "46.63Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "316754977",
+"nom": "MANUTENTION SERVICE",
+"naf": "46.69B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "423659176",
+"nom": "CHAPUIS CHARLES",
+"naf": "46.61Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "451858385",
+"nom": "FUGAM",
+"naf": "47.91B",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "343497590",
+"nom": "HELIOGREEN SAS (HELIOGREEN)",
+"naf": "46.61Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "496950114",
+"nom": "ETABLISSEMENTS F. DUMEIL ET COMPAGNIE",
+"naf": "46.73A",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "497804609",
+"nom": "REMORQUES DE L'ESTEREL",
+"naf": "45.19Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "379155823",
+"nom": "SD LAQUES SYSTEMES",
+"naf": "46.73B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "982544470",
+"nom": "THEOUTATES (MARCHE AUX FLEURS)",
+"naf": "47.76Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "390803179",
+"nom": "BREUIL CHAUSSURES",
+"naf": "47.72A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "533992483",
+"nom": "FUSIUM ENERGY (MANECO ENERGY)",
+"naf": "47.59B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "410383277",
+"nom": "COMBRONDE AGRI",
+"naf": "46.75Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "410198022",
+"nom": "PSI DISTRIBUTION",
+"naf": "46.18Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "542044656",
+"nom": "LABORATOIRE PERRIGO FRANCE",
+"naf": "46.46Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "894822337",
+"nom": "ESPACE AUTOMOBILE DMO 63 (DMO 63)",
+"naf": "45.11Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "403201056",
+"nom": "SEVI 63",
+"naf": "45.11Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "937924751",
+"nom": "CHENE D'ANGE",
+"naf": "47.76Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "487802126",
+"nom": "LE NOUVEL",
+"naf": "46.24Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "343946950",
+"nom": "GROUPE DUNATIS",
+"naf": "47.78C",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "305273146",
+"nom": "ETABLISSEMENTS MAILLET",
+"naf": "46.61Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "322556879",
+"nom": "FLORIS BORDEAUX",
+"naf": "46.22Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "911400109",
+"nom": "SO KIDS AQUITAINE",
+"naf": "47.71Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "326397494",
+"nom": "ETABLISSEMENTS MARCHADIER SAS",
+"naf": "46.61Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "350136586",
+"nom": "COLVEMAT CENTRE AUVERGNE.",
+"naf": "46.69B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "391018330",
+"nom": "LIMATECH",
+"naf": "46.69B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "872200209",
+"nom": "CARROSSERIE BUIRE",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "510374622",
+"nom": "SOCMA ELEVAGES",
+"naf": "46.69B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "448992479",
+"nom": "ARCIS PNEUS",
+"naf": "45.31Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "429836935",
+"nom": "TINEL AUVERGNE",
+"naf": "47.22Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "407845411",
+"nom": "KIRIEL",
+"naf": "46.21Z",
+"effectif": "11",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "572201671",
+"nom": "EMBELIA",
+"naf": "46.76Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "749847349",
+"nom": "ALL-ROAD",
+"naf": "46.63Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "449434562",
+"nom": "ORAPI MAINTENANCE",
+"naf": "46.75Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "434522355",
+"nom": "SIMONE MAHLER",
+"naf": "46.45Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "318490844",
+"nom": "AUGELEC",
+"naf": "46.69A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "478100712",
+"nom": "DECO TECH SUD",
+"naf": "46.73B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "338806474",
+"nom": "VGRF AUVERGNE",
+"naf": "45.11Z",
+"effectif": "31",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "333685360",
+"nom": "LA BOUTIQUE (GLG TOUT A PRIX DISCOUNT - LE MARCHE AUX AFFAIRES)",
+"naf": "47.78C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "808638746",
+"nom": "MT 63",
+"naf": "47.71Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "381743335",
+"nom": "ECOLAB SNC",
+"naf": "46.75Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "821020237",
+"nom": "COM CONNECT",
+"naf": "47.42Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "350002960",
+"nom": "ORTHO MEDIC",
+"naf": "46.46Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "948972377",
+"nom": "BR AUVERGNE (BR AUVERGNE)",
+"naf": "47.74Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "378692628",
+"nom": "MULTIBOIS",
+"naf": "46.73A",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "352724017",
+"nom": "M2H",
+"naf": "46.69B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "382052918",
+"nom": "AUTOMOBILES DU VAL D ALLIER",
+"naf": "45.11Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "513372078",
+"nom": "INTERRA PRO",
+"naf": "46.75Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "523883353",
+"nom": "MANECO BOIS",
+"naf": "47.59B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "524076288",
+"nom": "LOC'ONE 63",
+"naf": "47.64Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "857802078",
+"nom": "COMPTOIR D'ACIERS SPECIAUX DE L'OUEST (CASO)",
+"naf": "46.72Z",
+"effectif": "21",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "750858482",
+"nom": "MATHON DEVELOPPEMENT",
+"naf": "47.91B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "886150085",
+"nom": "ETABLISSEMENTS DEVILLE",
+"naf": "46.72Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "417928942",
+"nom": "LAMPE SERVICE ECLAIRAGE (LSE)",
+"naf": "46.69A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "632045381",
+"nom": "ERAMET (ERAMET)",
+"naf": "46.72Z",
+"effectif": "41",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "429885619",
+"nom": "JADE",
+"naf": "47.71Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "338552037",
+"nom": "BIJOUTERIE NURIT R",
+"naf": "47.77Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "337672349",
+"nom": "THERMIPIECE",
+"naf": "46.74B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "919212175",
+"nom": "COMPRIX CLERM",
+"naf": "47.19B",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "339812059",
+"nom": "CLERMONT FERRAND DISTRIBUTION (CLERDIS)",
+"naf": "47.11F",
+"effectif": "41",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "342024353",
+"nom": "CENTRE MOTEUR ENERGIE (CME)",
+"naf": "46.69B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "379037559",
+"nom": "ERIKS",
+"naf": "46.69B",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "841399074",
+"nom": "BO RO MAT - BOIS ROCHE MATERIAUX",
+"naf": "46.73A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "391853553",
+"nom": "MECANIQUE HYDRAULIQUE SERVICES",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "421365800",
+"nom": "ANCONETTI AUVERGNE",
+"naf": "46.73B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "441009800",
+"nom": "VIZET PNEU SERVICES",
+"naf": "45.31Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "428669907",
+"nom": "HAIR DESIGN GROUP",
+"naf": "47.75Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "344398516",
+"nom": "SOCIETE D'APPROVISIONNEMENT POUR FONDERIES ET ACIERIES (S.A.F.A.)",
+"naf": "46.72Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "493290415",
+"nom": "LES CAVES MARCON (SECTION 48 CAVE MARCON)",
+"naf": "46.34Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "802893115",
+"nom": "BE CLIM (BC AUVERGNE)",
+"naf": "46.74B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "808614200",
+"nom": "L.A. DISTRIBUTION (LIQUID AROM DISTRIBUTION)",
+"naf": "47.78C",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "503457020",
+"nom": "PRESTITUBE",
+"naf": "46.69B",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "501980593",
+"nom": "LUXURY OF RETAIL",
+"naf": "46.45Z",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "382253771",
+"nom": "DOME LCV",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "382839314",
+"nom": "RDC",
+"naf": "46.41Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "393391347",
+"nom": "MARIDAT 19-63",
+"naf": "46.61Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "537627952",
+"nom": "AUVERGNE T (AUVERGNE TRUCKS)",
+"naf": "45.20B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "410616254",
+"nom": "CARROSSERIE MICHEL",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "619200678",
+"nom": "DS DISTRIBUTION",
+"naf": "46.43Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "751907049",
+"nom": "AD RADIOCOMS",
+"naf": "46.52Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "622041481",
+"nom": "BANG & OLUFSEN FRANCE",
+"naf": "46.43Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "404533937",
+"nom": "CENTRE EUROPEEN D'ESSAIS DE RECHERCHES ET DE TECHNIQUES AUTOMOBILES (CEERTA)",
+"naf": "45.31Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "892265398",
+"nom": "HARGASSNER FRANCE MASSIF-CENTRAL (HARGASSNER FRANCE MASSIF-CENTRAL)",
+"naf": "46.74B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "444892277",
+"nom": "ULIMED",
+"naf": "47.91B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "344282207",
+"nom": "ABEILLE D'AUVERGNE (NATURAPI)",
+"naf": "46.61Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "343283677",
+"nom": "MOCRIXA (INTERMARCHE)",
+"naf": "47.11D",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "347647760",
+"nom": "BATI BRICO",
+"naf": "46.73A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "444426456",
+"nom": "DOME SERVICES PNEUMATIQUES",
+"naf": "45.32Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "306553173",
+"nom": "BUREAU SERVICE",
+"naf": "47.78C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "429496540",
+"nom": "RELAIS POIDS LOURDS AUVERGNE",
+"naf": "45.20B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "305449043",
+"nom": "DETERCENTRE - CLEOR (DETERCENTRE & CLEOR)",
+"naf": "46.44Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "312239312",
+"nom": "ETS RAY",
+"naf": "46.61Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "301769626",
+"nom": "BOULEGON PARRY",
+"naf": "46.69C",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "434783619",
+"nom": "SRD COM AUBIERE (CAP LIBERTE)",
+"naf": "45.11Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "319722054",
+"nom": "NEYRIAL CENTRE FRANCE",
+"naf": "46.51Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "491796561",
+"nom": "ORIANE",
+"naf": "46.22Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "350001228",
+"nom": "ROS DIGITAL GRAND SUD-EST (FBI GRAND SUD EST RHONE)",
+"naf": "46.66Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "353782501",
+"nom": "CALDIC FRANCE",
+"naf": "46.75Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "498926625",
+"nom": "ISEKI FRANCE SAS",
+"naf": "46.61Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "380558064",
+"nom": "ETABLISSEMENTS REYT",
+"naf": "46.61Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "379983620",
+"nom": "UNITED MACHINING FRANCE SAS (AGIE CHARMILLES SAS)",
+"naf": "46.62Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "490877297",
+"nom": "TOMLEA",
+"naf": "47.77Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "332863760",
+"nom": "CHAUSS 63",
+"naf": "47.72A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "381118827",
+"nom": "ETABLISSEMENTS DUCROS",
+"naf": "46.73A",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "981143092",
+"nom": "KLAXCAR FRANCE AUTOMOTIVE",
+"naf": "45.31Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "384219531",
+"nom": "OPTIQUE DUCLOUX",
+"naf": "47.78A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "525386306",
+"nom": "SOREFAB S.N.",
+"naf": "46.19B",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "519773741",
+"nom": "K-DIS",
+"naf": "46.32A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "800352270",
+"nom": "INTERFLEX",
+"naf": "46.69B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "800366965",
+"nom": "SO KIDS",
+"naf": "47.71Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "802593996",
+"nom": "SCOP LIBRAIRIE LES VOLCANS",
+"naf": "47.61Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "326616273",
+"nom": "SOCIETE DOMES VIANDES",
+"naf": "47.22Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "312346109",
+"nom": "ROBINETTERIE INDUSTRIELLE VALENTINOISE (ROBIVAL / LA ROBINETIQUE) (ROBIVAL)",
+"naf": "46.74B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "893240770",
+"nom": "EMA",
+"naf": "47.19B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "750940124",
+"nom": "N2P DISTRIBUTION",
+"naf": "46.46Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "321139131",
+"nom": "LEVIGNE ETABLISSEMENTS",
+"naf": "46.73A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "403222029",
+"nom": "PRESTIGE CARS",
+"naf": "45.11Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "421263989",
+"nom": "M S 42",
+"naf": "46.69B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "753914977",
+"nom": "H2R (MOLL VOTRE CARROSSIER)",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "530326842",
+"nom": "GPS BEEF",
+"naf": "47.22Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "409755105",
+"nom": "PASSION MOTORCYCLE",
+"naf": "45.11Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "303938484",
+"nom": "NOEMIS",
+"naf": "46.52Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "884300252",
+"nom": "PHM VEYRE",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "413026493",
+"nom": "GARAGE GAUTHIER",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "413027129",
+"nom": "BABYMOOV GROUP",
+"naf": "46.49Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "429772866",
+"nom": "PURMO GROUP FRANCE",
+"naf": "46.74B",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "315280214",
+"nom": "AGENCE DISTRIBUTION INDUSTRIELLE FOREZ (ADIFOR)",
+"naf": "46.69B",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "799362892",
+"nom": "FF2I SOLUTIONS (MOABEE)",
+"naf": "46.51Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "438962250",
+"nom": "GARAGE BRUNO SANCHEZ",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "790922553",
+"nom": "CLERMONT CARROSSERIE",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "790151310",
+"nom": "MEDIC CENTRE INDUSTRIE",
+"naf": "46.46Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "434950549",
+"nom": "ETABLISSEMENTS DUMAS",
+"naf": "46.32A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "334026945",
+"nom": "ETS GOURDY PERE ET FILS",
+"naf": "46.23Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "332201821",
+"nom": "ENVAL DISTRIBUTION (ENVALDIS)",
+"naf": "47.11F",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 1
+},
+{
+"siren": "449353853",
+"nom": "GARAGE COTTIER",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "331065672",
+"nom": "BOUCHERIE DURAND (LE BOEUF A GOGO)",
+"naf": "47.22Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "812872869",
+"nom": "SPORT VAL D'ALLIER",
+"naf": "47.64Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "966502528",
+"nom": "FRANCE COLLECTIVITE HYGIENE EN ABREGE FCH",
+"naf": "46.44Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "350694378",
+"nom": "ETS MARVALIN",
+"naf": "46.61Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "489038133",
+"nom": "AUVERGNE DISTRIBUTION SAS",
+"naf": "45.19Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "484688080",
+"nom": "FLGT DISTRIBUTION",
+"naf": "47.11C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "380307843",
+"nom": "LABORATOIRE CEVRAI F.C.V. (LABORATOIRE CEVRAI F.C.V.)",
+"naf": "46.36Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "824566970",
+"nom": "BOGUS (JOUR DE FETE)",
+"naf": "47.59B",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "378709182",
+"nom": "M.G.F. SPORTS",
+"naf": "47.91B",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "519162291",
+"nom": "CRISPIN MEDICAL",
+"naf": "46.46Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "502697428",
+"nom": "K 2 M",
+"naf": "46.39B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "980433205",
+"nom": "INSTITUT DES VOLCANS",
+"naf": "47.75Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "528932999",
+"nom": "PAGEDID",
+"naf": "46.17A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "404745275",
+"nom": "AMEFA FRANCE",
+"naf": "46.44Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "407526334",
+"nom": "PARCS ENCHERES",
+"naf": "47.79Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "408890911",
+"nom": "ELECTRO LOIRE",
+"naf": "46.52Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "404482382",
+"nom": "SIBEL",
+"naf": "46.24Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "539713487",
+"nom": "OBJECTIF SANTE (OBJECTIF SANTE)",
+"naf": "47.74Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "063500730",
+"nom": "EUROTECHNI",
+"naf": "46.69B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "300094562",
+"nom": "SENIOR & CIE",
+"naf": "47.91A",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "652009044",
+"nom": "LABORATOIRES ALCON",
+"naf": "46.46Z",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "444409320",
+"nom": "A. T. OPTIMAT 63",
+"naf": "46.63Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "327775755",
+"nom": "LEICA GEOSYSTEMS (LEICA GEOSYSTEMS)",
+"naf": "46.52Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "800070724",
+"nom": "GABLIA (CRUSH)",
+"naf": "46.19B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "318947132",
+"nom": "JACQUET BROSSARD DISTRIBUTION (JBD)",
+"naf": "46.36Z",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "442642690",
+"nom": "PEGGY JOSSERAND (BERNACHON)",
+"naf": "47.11C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "434624946",
+"nom": "JAUNE & BLEU",
+"naf": "47.52B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "424653236",
+"nom": "SARL PERRE ET BEYGNIER (SARL PERRE)",
+"naf": "46.61Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "893112334",
+"nom": "BERTHELOT # BIO",
+"naf": "47.78C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "428215032",
+"nom": "WORLDMARECHAL",
+"naf": "46.38A",
+"effectif": "12",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "309552297",
+"nom": "TRANSMANUCENTRE",
+"naf": "46.69B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "332651595",
+"nom": "CHEMINEES SEGUIN-DUTERIEZ (CSD)",
+"naf": "46.74B",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "331355263",
+"nom": "SOCIETE NATIONALE D'EXPLOITATION INDUSTRIELLE DES TABACS ET ALLUMETTES (IMPERIAL BRANDS - SEITA) (SEITA)",
+"naf": "46.35Z",
+"effectif": "32",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "451177273",
+"nom": "FAURIE TRUCKS CLERMONT-FERRAND",
+"naf": "45.19Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "337547525",
+"nom": "FONTE FLAMME",
+"naf": "46.49Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "330395625",
+"nom": "CHANET ET SES ENFANTS",
+"naf": "47.52B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "341167435",
+"nom": "COLETTE POIDRAS (MONIER)",
+"naf": "47.62Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "338007164",
+"nom": "ZWILLER SA",
+"naf": "46.49Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "338688278",
+"nom": "GARAGE GILLES MOUREY",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "338933351",
+"nom": "SYLAMED",
+"naf": "46.46Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "452685951",
+"nom": "PERIE FRANCE",
+"naf": "46.69C",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "447612177",
+"nom": "RIVACOLD FRANCE",
+"naf": "46.69B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "348066051",
+"nom": "LUXASTORE DECO (LUXASTORE DECO)",
+"naf": "47.52A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "343743118",
+"nom": "ETABLISSEMENTS CARTON",
+"naf": "46.61Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "824268551",
+"nom": "VIVA LAVIDA",
+"naf": "47.29Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "351980925",
+"nom": "AVENIR TELECOM",
+"naf": "46.52Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "344089560",
+"nom": "VERMEIREN FRANCE",
+"naf": "46.46Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "818476053",
+"nom": "BAUER DISTRIBUTION",
+"naf": "47.72A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "490842440",
+"nom": "1979 RETAIL",
+"naf": "47.91A",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "493728786",
+"nom": "SELAS PHARMACIE LE FORUM",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "495121568",
+"nom": "VOLTADIS",
+"naf": "46.19B",
+"effectif": "12",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "966202012",
+"nom": "SOCIETE CARTRY ET COMPAGNIE",
+"naf": "46.33Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "382683134",
+"nom": "JAUDE OPTIQUE",
+"naf": "47.78A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "504378555",
+"nom": "VALTA",
+"naf": "47.78C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "508029501",
+"nom": "VITALVIE",
+"naf": "47.29Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "391673357",
+"nom": "ZG LIGHTING FRANCE",
+"naf": "46.47Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "857200828",
+"nom": "KONG (OPTICIEN KRYS)",
+"naf": "47.78A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "856201298",
+"nom": "ETABLISSEMENTS BUIG ET VAURY",
+"naf": "46.73A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "414345074",
+"nom": "FALGOUX 2000",
+"naf": "47.64Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "410687321",
+"nom": "SPORT VOLCAN",
+"naf": "47.64Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "410783492",
+"nom": "YOKOHAMA TWS FRANCE SAS",
+"naf": "45.31Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "409589843",
+"nom": "SA MATEX",
+"naf": "47.59A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "529614398",
+"nom": "MVMT",
+"naf": "47.64Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "429723380",
+"nom": "SELEC PRO AUVERGNE",
+"naf": "46.69C",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "893696724",
+"nom": "MANY DISTRIBUTION",
+"naf": "47.72A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "793114885",
+"nom": "JSR RIOM",
+"naf": "47.59A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "302382742",
+"nom": "JODAS (JODAS-PRADEL EXCELLE)",
+"naf": "46.49Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "308306711",
+"nom": "ETS LARZAT ET MEYRONNE",
+"naf": "46.71Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "325204584",
+"nom": "AUTO 19 SPORT",
+"naf": "45.20A",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "808453922",
+"nom": "FILIAD",
+"naf": "47.59B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "343183521",
+"nom": "NIPRO MEDICAL FRANCE",
+"naf": "46.46Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "333585149",
+"nom": "FRANCE FRAIS AUVERGNE (CSF)",
+"naf": "46.33Z",
+"effectif": "22",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "444573752",
+"nom": "SELECOM-AGEVE",
+"naf": "46.69A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "438854325",
+"nom": "S C CHANTELOUBE (STEPHANE CHANTELOUBE FLEURISTE)",
+"naf": "47.76Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "919212167",
+"nom": "COMPRIX ISS",
+"naf": "47.11E",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "803738681",
+"nom": "MOZAC OPTIQUE",
+"naf": "47.78A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "492063813",
+"nom": "CADRAGE DEBORD",
+"naf": "47.59A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "488646159",
+"nom": "SARL REVETTECH",
+"naf": "46.69B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "821834165",
+"nom": "N2D DISTRIBUTION",
+"naf": "46.46Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "494231004",
+"nom": "SARL 2 C (2C COMPETITION)",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "498536655",
+"nom": "KENZAI",
+"naf": "46.73A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "391390416",
+"nom": "JALLET",
+"naf": "46.31Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "394716591",
+"nom": "DISTRIFRAIS BRIOUDE",
+"naf": "47.99A",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "519395602",
+"nom": "PA2M",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "399525492",
+"nom": "COUTELLERIE CHAMBRIARD",
+"naf": "47.59B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "870200508",
+"nom": "TELE SERVICE DES DOMES (TSD)",
+"naf": "47.54Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "414621235",
+"nom": "CHARTOIRE JEAN LOUIS ET FILS",
+"naf": "45.20B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "538766460",
+"nom": "THEOPHILE",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "538770413",
+"nom": "AD CARS (AD CARS)",
+"naf": "45.11Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "889816203",
+"nom": "AUVERGNE UTILITAIRE (AUVERGNE UTILITAIRE)",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "887759926",
+"nom": "DLV PRO (DLV PRO)",
+"naf": "46.61Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "879836054",
+"nom": "SAVEURS DE L'ARTENSE (BOUCHERIE BERTRAND)",
+"naf": "47.22Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "404000408",
+"nom": "LANROD (INTERMARCHE)",
+"naf": "47.11D",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "411969157",
+"nom": "SA ALPEF",
+"naf": "47.64Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "534470042",
+"nom": "EDENDIS",
+"naf": "47.11D",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "883958043",
+"nom": "EBB",
+"naf": "47.52A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "750124257",
+"nom": "BOUDET",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "402673164",
+"nom": "DIESEL AUVERGNE SAS (GARAGE DIESEL AUVERGNE)",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "920557527",
+"nom": "DREAM MOTORS AUTOMOBILES",
+"naf": "45.11Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "413144775",
+"nom": "VETO SANTE (VETO SANTE)",
+"naf": "46.46Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "433933728",
+"nom": "SAS VARENNE",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "885278697",
+"nom": "DOMES PHARMA FR",
+"naf": "46.46Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "479068918",
+"nom": "SERGOUD",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "798875316",
+"nom": "MARCEGA",
+"naf": "47.71Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "798891081",
+"nom": "PHARMACIE GAGNAIRE",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "454000779",
+"nom": "JARDIN DE LIMAGNE",
+"naf": "46.31Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "445206998",
+"nom": "PHARMACIE BERGOUGNAN CARREFOUR GALAXIE",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "329449185",
+"nom": "JADAMIC",
+"naf": "47.52B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "347411738",
+"nom": "JOLDE",
+"naf": "47.11D",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "332539352",
+"nom": "WONDAY (WONDAY)",
+"naf": "46.49Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "920870961",
+"nom": "CLERSPORT",
+"naf": "47.64Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "444123046",
+"nom": "GRDIS",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "789953262",
+"nom": "COULEUR INDUSTRIE AUTOMOBILE (COULEUR INDUSTRIE AUTOMOBILE) (C.I.A.)",
+"naf": "45.32Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "908554157",
+"nom": "KAUM (OPTICIEN KRYS)",
+"naf": "47.78A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "438406399",
+"nom": "TIAKO",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "438906034",
+"nom": "AMBIANCE MOTO 63",
+"naf": "45.40Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "911046266",
+"nom": "CEYZEDIS",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "321833097",
+"nom": "CLIO-BLUE",
+"naf": "46.49Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "321840878",
+"nom": "CLERMONT LOISIRS",
+"naf": "45.40Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "431833342",
+"nom": "FINET PRADIER OPTIQUE",
+"naf": "47.78A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "325274439",
+"nom": "SARL BOUCHERIE DURIF",
+"naf": "47.22Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "324095306",
+"nom": "LABORATOIRE PERFORMANCE HABITAT (L.P.H.)",
+"naf": "46.75Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "441333184",
+"nom": "FRAIS LIVRE",
+"naf": "46.39A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 1
+},
+{
+"siren": "434030433",
+"nom": "EPPENDORF FRANCE",
+"naf": "46.69B",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "434972931",
+"nom": "SAS LE COLIBRI DE DE LA LIMAGNE (BIOCOOP RIOM SUD)",
+"naf": "47.11B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "437989593",
+"nom": "INTEROUGE.COM SAS",
+"naf": "46.49Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "325436475",
+"nom": "STID",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "819648098",
+"nom": "VEYRE DIS",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "818995888",
+"nom": "ALBERTO MOTORS (ALBERTO MOTORS)",
+"naf": "46.63Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "820653442",
+"nom": "ROCDISTRI (MARKET)",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "824192397",
+"nom": "LE VENT A LA FRANCAISE (LE VENT A LA FRANCAISE)",
+"naf": "47.91A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "488984592",
+"nom": "MARTENAT AUVERGNE SAS",
+"naf": "45.19Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "489148080",
+"nom": "NATURE CHASSE PECHE",
+"naf": "47.64Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "824423438",
+"nom": "TREBAM",
+"naf": "47.52A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "824484026",
+"nom": "DAFY@STORE (DAFY @STORE)",
+"naf": "47.91B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "977994698",
+"nom": "MARBEAUDIS (CARREFOUR MARKET)",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "832671291",
+"nom": "BOUCHERIE CHARCUTERIE VIDAS (BOUCHERIE-CHARCUTERIE VIDAS)",
+"naf": "47.22Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "493708317",
+"nom": "BLACKROCK GAMES (BLACKROCK EDITIONS)",
+"naf": "46.49Z",
+"effectif": "12",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "380006312",
+"nom": "COMMERCIALISATION PRODUITS TERROIR D AUVERGNE (CPTA)",
+"naf": "46.33Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "830798310",
+"nom": "EBDIS",
+"naf": "47.52B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "831307301",
+"nom": "VOLTANEO",
+"naf": "46.69C",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "504592619",
+"nom": "FROTFORT",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "389115346",
+"nom": "DISTRIVIC",
+"naf": "47.11D",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "490954377",
+"nom": "SELARL PHARMACIE DES MARONNIERS (PHARMACIE DES MARRONNIERS)",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "497934414",
+"nom": "LEMBRONDIS",
+"naf": "47.11D",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "823151964",
+"nom": "PONTDIS",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "490555596",
+"nom": "SELARL PHARMACIE FLORI MESTER",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "333313633",
+"nom": "BAUVAL (INTERMARCHE)",
+"naf": "47.11D",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "451871370",
+"nom": "CARROSSERIE TAILLANDIER",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "381350933",
+"nom": "AUVERGNE MAREE",
+"naf": "46.38A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "951924604",
+"nom": "JAUDE SPORT",
+"naf": "47.64Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "381422419",
+"nom": "TELFAX COMMUNICATIONS (TELFAX)",
+"naf": "46.52Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "518068168",
+"nom": "MAELYA",
+"naf": "47.11B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "860200237",
+"nom": "SOCIETE LA NICOISE",
+"naf": "46.31Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "840459929",
+"nom": "AUVERGNE REPARATION SERVICES",
+"naf": "45.20B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "840701171",
+"nom": "SO KIDS CLERMONT (ORCHESTRA)",
+"naf": "47.71Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "512763210",
+"nom": "PHARMACIE DES BRAYAUDS",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "392783163",
+"nom": "ROBERT SCHMITT",
+"naf": "46.21Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "987794997",
+"nom": "JONSALINS",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "513227769",
+"nom": "SELARL PHARMACIE GAGNAIRE",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "844846824",
+"nom": "PHARMACIE DU MIDI",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "398400895",
+"nom": "SNC PHARMACIE OLIVIER",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "520389198",
+"nom": "OTC CONCEPT",
+"naf": "46.36Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "401731336",
+"nom": "PGDIS.PAPETIQUE PRO",
+"naf": "46.49Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "873200547",
+"nom": "SOCIETE INTERNATIONALE DE CONFORT AMEUBLEMENT ET LOISIRS (SICAL)",
+"naf": "47.59A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "852202795",
+"nom": "AMBERT AUTOMOBILE",
+"naf": "45.11Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "419868534",
+"nom": "SAS AGRI CONDIMENTS",
+"naf": "46.31Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "438312670",
+"nom": "LIMAGNE FLEURS (LIMAGNE FLEURS)",
+"naf": "46.22Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "788882223",
+"nom": "SARL CAP DIFF 63",
+"naf": "47.59B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "447910712",
+"nom": "MENZIL",
+"naf": "47.22Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "750833204",
+"nom": "BRAISTIGOUD",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "420668915",
+"nom": "NOIRZO (INTERMARCHE)",
+"naf": "47.11D",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "751969858",
+"nom": "UPERCUT",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "752923920",
+"nom": "FERME DES VOLCANS",
+"naf": "46.31Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "530720416",
+"nom": "2M AUTO",
+"naf": "45.11Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "407893775",
+"nom": "KENVIN",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "531463016",
+"nom": "PARTAUTO (PARTAUTO)",
+"naf": "45.32Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "409731270",
+"nom": "SELARL DE PHARMACIENS D'OFFICINE PHARMACIE LAPORTE CENTRE JAUDE",
+"naf": "47.73Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "418328118",
+"nom": "ZOE 63",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "417756079",
+"nom": "PHARMACIE DES ARVERNES",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "534071345",
+"nom": "MATERIEL AGRICOLE INDUSTRIEL D'AUVERGNE M A I A (M A I A)",
+"naf": "46.61Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "449812247",
+"nom": "DU BOIS JOLI",
+"naf": "47.29Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "450946637",
+"nom": "NORVER (INTERMARCHE)",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "341477313",
+"nom": "SARL GARAGE ALAIN BORSIER",
+"naf": "47.30Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "342063823",
+"nom": "MENAUTO",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "430431528",
+"nom": "SODISSOIRE (INTERMARCHE)",
+"naf": "47.11D",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "790129464",
+"nom": "GARAGE MAMET",
+"naf": "45.11Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "323874016",
+"nom": "DELAIRE",
+"naf": "46.69C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "441320942",
+"nom": "RANDECO (INTERMARCHE)",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "440881514",
+"nom": "RIOM SPORT",
+"naf": "47.64Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "912385291",
+"nom": "ZAYAN DISTRIBUTION",
+"naf": "47.11C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "435580097",
+"nom": "ZAMBON FRANCE S.A",
+"naf": "46.46Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "479409468",
+"nom": "PHARMACIE DU LEMBRON",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "451743108",
+"nom": "VESSELY QUINCAILLERIE SARL",
+"naf": "46.74A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "925297343",
+"nom": "GRANDE PHARMACIE CLERMONTOISE (GRANDE PHARMACIE CLERMONTOISE)",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "453332462",
+"nom": "BFB AUTOMOBILES",
+"naf": "45.11Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "449219401",
+"nom": "GAZ MATERIEL D'AUVERGNE -G.M.A.",
+"naf": "46.71Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "449664010",
+"nom": "JERECO",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "331803056",
+"nom": "SODEVI",
+"naf": "46.44Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "341928422",
+"nom": "ETS DAFFIX (CHARADE MOTO)",
+"naf": "45.40Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "491421178",
+"nom": "PHARMACIE DE SEMAPHORE",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "493347249",
+"nom": "GP MENUISERIE",
+"naf": "46.73A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "492988480",
+"nom": "FAURIE TRUCKS RIOM",
+"naf": "45.20B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "482003886",
+"nom": "PNEUS SERVICES CLERMONTOIS",
+"naf": "45.32Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "348062225",
+"nom": "SOMI",
+"naf": "47.11D",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "488172073",
+"nom": "LE POTAGER DE MONTAUBAN",
+"naf": "47.21Z",
+"effectif": "11",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "824659734",
+"nom": "CRILIFI",
+"naf": "47.52B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "499485670",
+"nom": "PHARMACIE BESSON",
+"naf": "47.73Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "490382942",
+"nom": "PHARMACIE LA PARDIEU",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "499074672",
+"nom": "AUVERGNE PALETTES SERVICE (A.P.S.)",
+"naf": "46.73A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "830512166",
+"nom": "COMPAGNIE FRANCE CHIMIE II",
+"naf": "46.75Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "823466032",
+"nom": "ALLIANCE CENTRE AUVERGNE",
+"naf": "45.31Z",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "509244349",
+"nom": "DELILLE DISTRIBUTION",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "977766187",
+"nom": "OC & CO 63",
+"naf": "47.78C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "395295959",
+"nom": "SARL ETS GUILLAUME",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "519622120",
+"nom": "SOUDAGE MAINTENANCE NEGOCE (SMN)",
+"naf": "46.69B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "401316393",
+"nom": "CHANTELAUZE TECHNIQUE CENTRE (CTC)",
+"naf": "46.90Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "987794112",
+"nom": "CALAO 27",
+"naf": "47.11F",
+"effectif": "22",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "838592038",
+"nom": "PHARMAMMOUTH (PHARMAMMOUTH)",
+"naf": "47.73Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "525178273",
+"nom": "SOVECA 63",
+"naf": "45.19Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "527632525",
+"nom": "PHARMACIE DU 11 NOVEMBRE",
+"naf": "47.73Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "682025069",
+"nom": "LEICA MICROSYSTEMES",
+"naf": "46.69B",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "891679151",
+"nom": "GBZ",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "421510546",
+"nom": "APR (AUVERGNE PNEUMATIQUES RACING)",
+"naf": "45.20A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "421302365",
+"nom": "EBI",
+"naf": "47.52B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "532870466",
+"nom": "CHGL",
+"naf": "47.11F",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "887593812",
+"nom": "LA TERRE DES BIOLCANS (BIOCOOP BLATIN)",
+"naf": "47.29Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "423168939",
+"nom": "SOCIETE D'ACHATS D'EQUIPEMENTS MOTOCYCLISTES (SADEM)",
+"naf": "46.49Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "752866673",
+"nom": "COMBRONDE DISTRI",
+"naf": "47.76Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "301189791",
+"nom": "BRENDANI",
+"naf": "46.36Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "752499921",
+"nom": "SARL ATELIER POUR L (APL)",
+"naf": "47.75Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "918949595",
+"nom": "SELARL MAURETTE (PHARMACIE DU LIVRADOIS)",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "322676545",
+"nom": "FORLANE",
+"naf": "46.75Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "437797517",
+"nom": "LABONNE CARROSSERIE",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "438741100",
+"nom": "SARL ACADIS",
+"naf": "46.17B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "912148814",
+"nom": "LABONNE CARROSSERIE PONT DU CHATEAU",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "912631660",
+"nom": "PHARMACIE CLERMONT NORD (PHARMAMMOUTH CLERMONT NORD)",
+"naf": "47.73Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "326942851",
+"nom": "DOGALA",
+"naf": "47.11D",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "443901798",
+"nom": "BRICONORD",
+"naf": "47.52B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "798536306",
+"nom": "YSIODIS",
+"naf": "47.11F",
+"effectif": "31",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "319128146",
+"nom": "SAS CLERMONT CHIMIE",
+"naf": "46.44Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "304428527",
+"nom": "SOUVENIR CADEAU DISTRIBUTION (SOCADIS)",
+"naf": "46.49Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "410173017",
+"nom": "DARIE",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "535420533",
+"nom": "CONFRATERNELLE D'EXPLOITATION ET DE REPARTITION PHARMACEUTIQUE RHIN RHONE MEDITERRANEE (CERP RHIN RHONE MEDI)",
+"naf": "46.46Z",
+"effectif": "42",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "320686496",
+"nom": "AUVERGNE FREINAGE",
+"naf": "45.31Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "791104383",
+"nom": "COMPTOIR CLERMONT AUTO PIECES",
+"naf": "45.31Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "423673623",
+"nom": "DISCONTAL",
+"naf": "47.22Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "753836691",
+"nom": "PHARMACIE DES FOURCHES (PHARMACIE DES FOURCHES)",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "303356166",
+"nom": "RIVERPACK",
+"naf": "46.76Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "903340339",
+"nom": "HYPERION",
+"naf": "47.76Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "317120046",
+"nom": "RICOUX",
+"naf": "45.11Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "434106217",
+"nom": "AMC AUVERGNE PL",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "430143404",
+"nom": "SIFLOOR",
+"naf": "46.73A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "922445846",
+"nom": "SYBIS",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "333813988",
+"nom": "ROYAT CENTRE AUTO",
+"naf": "45.11Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "808526339",
+"nom": "DELIVERT (ETABLISSEMENTS REOL)",
+"naf": "46.61Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "433342524",
+"nom": "BRUDICTE",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "903687507",
+"nom": "MJH DISTRIBUTION",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "431726090",
+"nom": "CJP",
+"naf": "45.32Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "430336693",
+"nom": "LEPINOIS BOIS INDUSTRIE (LBI)",
+"naf": "46.71Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "802954842",
+"nom": "MAISON FOURNET FAYARD (LE BRAVE AUVERGNAT ET LOU FOREZOU)",
+"naf": "47.81Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "921251203",
+"nom": "CHEN XUAN",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "448339457",
+"nom": "SELARL PHARMACIE DES 4 ROUTES",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "478403652",
+"nom": "IZAHO",
+"naf": "47.11F",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "451830848",
+"nom": "DELISSMAT",
+"naf": "47.71Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "807597224",
+"nom": "ETABLISSEMENTS MORICEAU",
+"naf": "46.32C",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "480903954",
+"nom": "DISTHIERS",
+"naf": "47.11D",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "342667193",
+"nom": "HELI-DRIVE",
+"naf": "45.11Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "343053625",
+"nom": "BRICO ISSOIRE",
+"naf": "47.52B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "340718055",
+"nom": "ISOMA",
+"naf": "47.11F",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "398988824",
+"nom": "GAUTHIER FRERES",
+"naf": "47.22Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "517914941",
+"nom": "B.R.E.M DISTRI",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "847511607",
+"nom": "SELARL JOLIVET (PHARMACIE DU PARC)",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "348032665",
+"nom": "CENDRAUTO (STATION MARCHE)",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "815178827",
+"nom": "SATORIZ CLERMONT (SATORIZ)",
+"naf": "47.29Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "815277520",
+"nom": "LA GRANDE PHARMACIE DU CENTRE COMMERCIAL D'ENVAL (LA GRANDE PHARMACIE DU CENTRE COMMERCIAL D'ENVAL)",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "821923976",
+"nom": "CLAMVALJEAN",
+"naf": "47.52B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "491162780",
+"nom": "SELARL PHARMACIE DU MARAIS",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "353389679",
+"nom": "AUTO 16",
+"naf": "45.11Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "492612353",
+"nom": "TILNESS (TILNESS)",
+"naf": "47.25Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "817781602",
+"nom": "GARAGE MOREL",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "345077663",
+"nom": "BRICO MOZAC",
+"naf": "47.52B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "814498275",
+"nom": "AGRI CEZALLIER",
+"naf": "46.61Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "345276760",
+"nom": "ARLANDIS",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "494652324",
+"nom": "PASCAL WITZ",
+"naf": "47.81Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "491200291",
+"nom": "CH'TI SVEC",
+"naf": "47.19B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "831217294",
+"nom": "BAKERY LEMPDES",
+"naf": "47.24Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "950375121",
+"nom": "MAURICE MESTRE ET FILS",
+"naf": "45.11Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "347691461",
+"nom": "MEUBLES CAVAGNA (CAVAGNA)",
+"naf": "47.59A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "452476534",
+"nom": "PHARMACIE MONTALEMBERT",
+"naf": "47.73Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "450648183",
+"nom": "GARAGE PAULIN (GARAGE PAULIN)",
+"naf": "45.11Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "500245923",
+"nom": "SOCIETE DE GRANULES D'ARLANC (SGA SAS)",
+"naf": "47.78B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "833730559",
+"nom": "THEA PHARMA (THEA PHARMA)",
+"naf": "46.46Z",
+"effectif": "22",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "387912389",
+"nom": "MIC SIGNALOC",
+"naf": "46.69B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "978584985",
+"nom": "SOIRLYNE",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "384148490",
+"nom": "AUTOMOBILES RVO",
+"naf": "45.11Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "838662351",
+"nom": "PHARMACIE DUCHER",
+"naf": "47.73Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "508329885",
+"nom": "GROUPE EUROSPORTS DIFFUSION (OXSILAB)",
+"naf": "46.90Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "392840872",
+"nom": "PHARMACIE VIVIANI",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "841398274",
+"nom": "MULTI-MECA (MULTI-MECA)",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "839229549",
+"nom": "ALC DISTRIBUTION (CARREFOUR MARKET)",
+"naf": "47.11D",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "515391167",
+"nom": "JNM DISTRIBUTION",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "401546700",
+"nom": "TOP PVC",
+"naf": "46.73A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "850057159",
+"nom": "PHARMACIE BASTIDE (PHARMACIE BASTIDE)",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "523708113",
+"nom": "COOPERATIVE COOPAL",
+"naf": "46.33Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "524512092",
+"nom": "JEROVE",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "850631268",
+"nom": "GREENB",
+"naf": "47.42Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "856200399",
+"nom": "AUVERGNE MOTOS",
+"naf": "45.40Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "866200769",
+"nom": "CLERMONT MATERIEL",
+"naf": "46.63Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "414081018",
+"nom": "PROM'INNOV (PMV)",
+"naf": "47.91B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "552076333",
+"nom": "UNISYS FRANCE",
+"naf": "46.52Z",
+"effectif": "22",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "562017830",
+"nom": "AVERY FRANCE",
+"naf": "46.49Z",
+"effectif": "21",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "408629749",
+"nom": "HALL DE L AUTO 63",
+"naf": "45.11Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "538960683",
+"nom": "TAKLOPE.COM",
+"naf": "47.91A",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "745680066",
+"nom": "THIERS AUTOMOBILE",
+"naf": "45.11Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "404052193",
+"nom": "TOP OFFICE",
+"naf": "46.66Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "534831649",
+"nom": "CENTRE AUVERGNE VEHICULES INDUSTRIELS (CAVI)",
+"naf": "45.20B",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "410350169",
+"nom": "CYRJUL (INTERMARCHE)",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "535105100",
+"nom": "ATELIER OLIVIER CHARNAY TELECOM (AOC TELECOM)",
+"naf": "46.52Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "538582545",
+"nom": "GAOLETTE",
+"naf": "47.11D",
+"effectif": "21",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "888979820",
+"nom": "PIREYRE & CO (PYREYRE CHARCUTIER TRAITEUR)",
+"naf": "47.22Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "423458231",
+"nom": "SERIC TECHNOLOGIE",
+"naf": "46.74B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "423130269",
+"nom": "SELAS PHARMACIE DE LA PLACE JEAN JAURES",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "904872512",
+"nom": "FANJUB",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "792451320",
+"nom": "LFA DIFFUSION (LA FERME AUVERGNATE)",
+"naf": "47.11C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "323068437",
+"nom": "DORAT",
+"naf": "46.61Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "792751620",
+"nom": "SO FETE (CENTRAKOR)",
+"naf": "47.78C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "789507688",
+"nom": "RSF DIFFUSION (EVASION 63 NARBONNE ACCESSOIRES)",
+"naf": "45.11Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "788268647",
+"nom": "MAGPRA",
+"naf": "46.39B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "435126958",
+"nom": "GARAGE GERARD BORDEL",
+"naf": "45.11Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "440114767",
+"nom": "MOTOKOO",
+"naf": "45.40Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "479100380",
+"nom": "PUYBARET PRO NEGOCES",
+"naf": "46.69B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "479135295",
+"nom": "LOVID",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "480634799",
+"nom": "LAURENT",
+"naf": "47.52B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "813022373",
+"nom": "PHARMACIE D'AIGUEPERSE (PHARMACIE D'AIGUEPERSE)",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "448324657",
+"nom": "MAXXESS FRANCE",
+"naf": "45.40Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "810736512",
+"nom": "ID INDUSTRIE",
+"naf": "47.78C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "343200564",
+"nom": "SODIP",
+"naf": "46.49Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "815095146",
+"nom": "VENEO",
+"naf": "47.19B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "812662161",
+"nom": "RESEAU DESTOCK",
+"naf": "46.42Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "438702664",
+"nom": "MAURER",
+"naf": "45.32Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "320826159",
+"nom": "SODICLER (LECLERC)",
+"naf": "47.11F",
+"effectif": "32",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "801969783",
+"nom": "SARL ISIK (TURKUAZ)",
+"naf": "47.11B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "329814016",
+"nom": "VIALA-PRAT (GARAGE A75 PL)",
+"naf": "45.20A",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "443901830",
+"nom": "CUENOT REGULATION",
+"naf": "46.69B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "448807073",
+"nom": "MYLIGHT150 FRANCE",
+"naf": "46.74B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "330507575",
+"nom": "MONBIL",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "327437596",
+"nom": "SAS MAXI DIFFUSION",
+"naf": "47.78C",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "491355913",
+"nom": "TRADIMEX FRANCE",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "823560701",
+"nom": "AUVERGNE TOURING",
+"naf": "45.40Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "492408448",
+"nom": "BABYMOOV FRANCE",
+"naf": "46.49Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "483278404",
+"nom": "GRELET PRODUCTIONS",
+"naf": "46.31Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "817744170",
+"nom": "DEMIRCI DISTRIBUTION (DEMIRCI DISTRIBUTION - D MARKET)",
+"naf": "46.39B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "379831548",
+"nom": "SARL TOUSPORTS",
+"naf": "47.64Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "380455295",
+"nom": "MARTIN CARAVANES (HUNYVERS CLERMONT)",
+"naf": "45.19Z",
+"effectif": "11",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "488051392",
+"nom": "SARL BULITE",
+"naf": "47.30Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "344888789",
+"nom": "ETS-A-MEYNIEL",
+"naf": "46.61Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "921379277",
+"nom": "LGS AGRI",
+"naf": "46.61Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "808270227",
+"nom": "DEGRIF AUTO (DEGRIF AUTO)",
+"naf": "45.11Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "928172444",
+"nom": "JSR AMBERT",
+"naf": "46.47Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "839440088",
+"nom": "ALLO.SOLAR",
+"naf": "47.19B",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "949315295",
+"nom": "DM3 (CARREFOUR MARKET)",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "390631364",
+"nom": "TITOINE (INTERMARCHE)",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "391617099",
+"nom": "BOUCHERIE FOUGEROUSE",
+"naf": "47.22Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "384738027",
+"nom": "SARL LE CLOS MALLY",
+"naf": "46.33Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "503328023",
+"nom": "GRANDE PHARMACIE DU CENTRE COMMERCIAL LA VARENNE",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "500994264",
+"nom": "PHARMACIE DU PATURAL",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "987790193",
+"nom": "CALAO 29",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "GE",
+"annonces": 0
+},
+{
+"siren": "511239444",
+"nom": "MON BENTO",
+"naf": "46.76Z",
+"effectif": "12",
+"categorie": "ETI",
+"annonces": 0
+},
+{
+"siren": "512032582",
+"nom": "CEPIA",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "396680100",
+"nom": "TECHNIQUE INDUSTRIELLE BOIS ET METAUX (TIBEM)",
+"naf": "46.62Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "397724105",
+"nom": "SARL VERLADIS",
+"naf": "46.21Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "398667535",
+"nom": "DECO TECH",
+"naf": "46.73B",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "401611447",
+"nom": "RIVALEST",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "847756905",
+"nom": "NOVA RIDE (NOVA RIDE)",
+"naf": "47.64Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "521455212",
+"nom": "PHARMACIE LEON BLUM",
+"naf": "47.73Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "861200210",
+"nom": "AUVERGNE BOULANGERE ET PATISSIERE",
+"naf": "46.90Z",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "531294890",
+"nom": "NOEMAE",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "881509178",
+"nom": "B2C (B2C)",
+"naf": "47.30Z",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "788973402",
+"nom": "LAURICA",
+"naf": "47.11D",
+"effectif": "11",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "844255646",
+"nom": "RG CASH",
+"naf": "46.39B",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+},
+{
+"siren": "890013923",
+"nom": "VJC DISTRIBUTION",
+"naf": "47.11D",
+"effectif": "12",
+"categorie": "PME",
+"annonces": 0
+}
+]
+}

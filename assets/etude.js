@@ -100,6 +100,19 @@ const GRAPHES = {
   anglais: (w, A) => parts(w, A.h6, "citent l'anglais"),
   intermediaires: (w, A) => parts(w, A.entreprises.intermediaires, "passent par un intermédiaire"),
   affichage: (w, A) => [barresPct(w, FAMILLES.map(f => ({ l: f, v: A.affichage[f][2], c: COUL[f], b: `${f} : ${nbf(A.affichage[f][1])} offres sur ${nbf(A.affichage[f][0])} affichent un salaire` })), null, "Part des offres qui affichent un salaire"), tableau(["Famille", "Offres", "Avec salaire", "Part"], FAMILLES.map(f => [f, nbf(A.affichage[f][0]), nbf(A.affichage[f][1]), nbf(A.affichage[f][2], 1) + "\u00a0%"]))],
+  competences: (w, A) => trois(w, A.marche.competences, "Part des annonces qui citent chaque compétence", "Compétence"),
+  regions: (w, A) => trois(w, A.marche.regions, "Part des offres par région", "Région"),
+  /* Offres actives à chaque relevé, une ligne par famille, nommée à son extrémité */
+  mouvement(w, A) {
+    const M = A.marche.mouvement, jours = M.dates.map(d => Date.parse(d)), H = 250, bas = H - 26, dr = w < 460 ? 96 : 150, g = 40, x = i => g + (jours[i] - jours[0]) / (jours[3] - jours[0]) * (w - g - dr), y = v => bas - (v - 1000) / 700 * (bas - 14);
+    const court = { "Réseau et client": "Réseau", "Direction commerciale": "Direction com." }, date = d => new Date(d).toLocaleDateString("fr-FR", { day: "numeric", month: "short" });
+    const fin = FAMILLES.map(f => ({ f, y: y(M.actives[f].at(-1)) })).sort((a, b) => a.y - b.y); fin.forEach((o, i) => { if (i && o.y - fin[i - 1].y < 18) o.y = fin[i - 1].y + 18; });
+    const s = [1000, 1200, 1400, 1600].map(v => L(g, y(v), w - dr, y(v), GRILLE) + T(0, y(v) + 5, nbf(v), GRIS)).join("") + M.dates.map((d, i) => T(x(i), H - 4, date(d), `text-anchor="middle" ${GRIS}`)).join("") +
+      FAMILLES.map(f => `<polyline points="${M.actives[f].map((v, i) => x(i) + "," + y(v)).join(" ")}" fill="none" stroke="${COUL[f]}" stroke-width="2"/>` + M.actives[f].map((v, i) => `<circle tabindex="0" data-b="${esc(`${f}, ${date(M.dates[i])} : ${nbf(v)} offres actives`)}" cx="${x(i)}" cy="${y(v)}" r="5" fill="${COUL[f]}" stroke="var(--fond-g,#fff)" stroke-width="2"/>`).join("")).join("") +
+      fin.map(o => T(w - dr + 12, o.y + 5, w < 460 ? court[o.f] || o.f : o.f)).join("");
+    return [`<svg viewBox="0 0 ${w} ${H}" height="${H}" role="img" aria-label="Offres actives par famille, du 6 au 26 octobre 2026">${s}</svg>`, tableau(["Famille", ...M.dates.map(date)], FAMILLES.map(f => [f, ...M.actives[f].map(v => nbf(v))]))];
+  },
+  taille63: (w, A) => parts(w, A.puydedome.test, "ont publié une annonce", "Taille", "entreprises"),
   entonnoir(w, A, R) {
     const t = R.trace.filter((x, i) => !i || x[2]), max = t[0][1], h = 50, x = v => v / max * (w - 70);
     return [`<svg viewBox="0 0 ${w} ${t.length * h}" height="${t.length * h}" role="img" aria-label="Le nettoyage, étape par étape">` + t.map((o, i) => `<g tabindex="0" data-b="${esc(o[2] ? `${nbf(o[2])} offres retirées à cette étape` : "Toutes les offres collectées")}"><rect x="0" y="${i * h}" width="${w}" height="${h}" fill="transparent"/>` + T(0, i * h + 16, o[0] + (o[2] ? ` (− ${nbf(o[2])})` : "")) + `<path d="M0 ${i * h + 23}h${x(o[1]) - 4}q4 0 4 4v8q0 4-4 4h${-(x(o[1]) - 4)}z" fill="${i === t.length - 1 ? "var(--encre)" : "#a3a3ad"}"/>` + T(x(o[1]) + 8, i * h + 36, nbf(o[1]), 'font-weight="600"') + "</g>").join("") + "</svg>", tableau(["Étape", "Offres restantes", "Retirées"], t.map(o => [o[0], nbf(o[1]), nbf(o[2])]))];
@@ -110,9 +123,16 @@ function paires(w, P, titre) {
   const m = Math.max(...lig.flatMap(o => [o.lo, o.hi, 0])), n = Math.min(...lig.flatMap(o => [o.lo, o.hi, 0]));
   return [foret(w, lig, { titre, bornes: [n - 1500, m + 1500] }), tableau(["Comparaison", "Écart", "Intervalle à 95 %", "p et taille d'effet"], lig.map(o => [o.l, FORMATS.eurs(o.v), `${FORMATS.eurs(o.lo)} à ${FORMATS.eurs(o.hi)}`, o.b.split("), ")[1]]))];
 }
-function parts(w, t, verbe) {
-  const oui = t.observe.reduce((s, x) => s + x[0], 0), lig = t.ordre.map((f, i) => ({ l: f, v: t.part[i], c: COUL[f] || "var(--encre)", b: `${f} : ${nbf(t.observe[i][0])} offres sur ${nbf(t.observe[i][0] + t.observe[i][1])} ${verbe} ; sans lien, on en attendrait ${nbf(t.theorique[i][0], 1)}` }));
-  return [barresPct(w, lig, 100 * oui / t.n, `Part des offres qui ${verbe}`), tableau(["Famille", "Oui, observé", "Oui, théorique", "Non, observé", "Non, théorique", "Poids dans le chi²"], t.ordre.map((f, i) => [f, nbf(t.observe[i][0]), nbf(t.theorique[i][0], 1), nbf(t.observe[i][1]), nbf(t.theorique[i][1], 1), nbf(t.contributions[i][0] + t.contributions[i][1], 1)]))];
+/* Trois familles sur une même ligne : un point par famille */
+function trois(w, lignes, titre, tete) {
+  const max = Math.max(...lignes.flatMap(l => l[1])) * 1.08, h = 46, H = lignes.length * h + 24, x = v => 8 + v / max * (w - 40), pas = max > 40 ? 20 : 10, t = []; for (let v = 0; v <= max; v += pas) t.push(v);
+  return [`<svg viewBox="0 0 ${w} ${H}" height="${H}" role="img" aria-label="${esc(titre)}">` + t.map(v => L(x(v), 0, x(v), H - 20, GRILLE) + T(x(v), H - 4, v + "\u00a0%", `text-anchor="${v ? "middle" : "start"}" ${GRIS}`)).join("") +
+    lignes.map(([l, v], i) => { const y = i * h + 31; return T(0, i * h + 16, l, 'paint-order="stroke" stroke="var(--fond-g,#fff)" stroke-width="5"') + L(x(Math.min(...v)), y, x(Math.max(...v)), y, 'stroke="#a3a3ad" stroke-width="2"') + v.map((p, j) => `<circle tabindex="0" data-b="${esc(`${l}, ${FAMILLES[j]} : ${nbf(p, 1)} %`)}" cx="${x(p)}" cy="${y + (v.some((q, n) => n !== j && Math.abs(x(q) - x(p)) < 13) ? (j - 1) * 8 : 0)}" r="${v.some((q, n) => n !== j && Math.abs(x(q) - x(p)) < 13) ? 5 : 7}" fill="${COUL[FAMILLES[j]]}" stroke="var(--fond-g,#fff)" stroke-width="2"/>`).join(""); }).join("") + "</svg>",
+    tableau([tete, ...FAMILLES], lignes.map(([l, v]) => [l, ...v.map(p => nbf(p, 1) + "\u00a0%")]))];
+}
+function parts(w, t, verbe, tete = "Famille", unite = "offres") {
+  const oui = t.observe.reduce((s, x) => s + x[0], 0), lig = t.ordre.map((f, i) => ({ l: f, v: t.part[i], c: COUL[f] || "var(--encre)", b: `${f} : ${nbf(t.observe[i][0])} ${unite} sur ${nbf(t.observe[i][0] + t.observe[i][1])} ${verbe} ; sans lien, on en attendrait ${nbf(t.theorique[i][0], 1)}` }));
+  return [barresPct(w, lig, 100 * oui / t.n, `Part des ${unite} qui ${verbe}`), tableau([tete, "Oui, observé", "Oui, théorique", "Non, observé", "Non, théorique", "Poids dans le chi²"], t.ordre.map((f, i) => [f, nbf(t.observe[i][0]), nbf(t.theorique[i][0], 1), nbf(t.observe[i][1]), nbf(t.theorique[i][1], 1), nbf(t.contributions[i][0] + t.contributions[i][1], 1)]))];
 }
 
 /* Le code-barres d'une étiquette : 40 traits, un tous les 2,5 % des offres, posés à leur salaire (échelle 15 à 100 k€). */

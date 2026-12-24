@@ -131,7 +131,7 @@ def indicatrices(df):
 
 
 # Des plateformes de recrutement ont une autre activité officielle (portail internet…) : leur nom les trahit.
-INTERMEDIAIRE = r"recrut|int[eé]rim|staffing|emploi|gojob|\brh\b"
+INTERMEDIAIRE = r"recrut|int[eé]rim|staffing|emploi|gojob|\brh\b|talent|skaelia|opensourcing|michael page"
 TAILLES = {"PME": "PME", "ETI": "Taille intermédiaire", "GE": "Grande entreprise"}
 
 
@@ -156,6 +156,63 @@ def entreprises(df, s, base):
             "magasin": anova({n: direct.loc[(direct["taille"] == n) & (direct["fam"] == "Magasin"), "sal"].to_numpy() for n in TAILLES.values()}),
             "par_famille": {f: {n: resume(x) for n in TAILLES.values()
                                 if len(x := direct.loc[(direct["fam"] == f) & (direct["taille"] == n), "sal"].to_numpy()) >= 10} for f in ORDRE}}
+
+
+REGIONS = {"Île-de-France": "75 77 78 91 92 93 94 95", "Auvergne-Rhône-Alpes": "01 03 07 15 26 38 42 43 63 69 73 74",
+           "Provence-Alpes-Côte d'Azur": "04 05 06 13 83 84", "Occitanie": "09 11 12 30 31 32 34 46 48 65 66 81 82",
+           "Nouvelle-Aquitaine": "16 17 19 23 24 33 40 47 64 79 86 87", "Pays de la Loire": "44 49 53 72 85", "Hauts-de-France": "02 59 60 62 80",
+           "Grand Est": "08 10 51 52 54 55 57 67 68 88", "Bretagne": "22 29 35 56", "Normandie": "14 27 50 61 76",
+           "Bourgogne-Franche-Comté": "21 25 39 58 70 71 89 90", "Centre-Val de Loire": "18 28 36 37 41 45"}
+COMPETENCES = ["Gestion de stock / inventaire", "Merchandising / VM", "Expérience / satisfaction client", "Gestion d'équipe / management",
+               "Suivi de KPI / tableaux de bord", "Négociation", "Développement de portefeuille", "Déplacements", "CRM / Salesforce", "Anglais"]
+
+
+def marche(df, base):
+    """Le marché, famille par famille : qui recrute, quelles compétences, où, et comment les annonces se renouvellent."""
+    ft = df[df["source"] == "France Travail"]
+    res = {"n_ft": {f: int((ft["fam"] == f).sum()) for f in ORDRE}, "competences": [], "regions": []}
+    for c in COMPETENCES:
+        a = ft["outils"].apply(lambda o: c in o)
+        res["competences"].append([c, [r(100 * a[ft["fam"] == f].mean(), 1) for f in ORDRE]])
+    region = {d: n for n, l in REGIONS.items() for d in l.split()}
+    loc = df.assign(region=df["dep"].map(region)).dropna(subset=["region"])
+    res["n_regions"] = {f: int((loc["fam"] == f).sum()) for f in ORDRE}
+    for n in loc["region"].value_counts().index[:9]:
+        res["regions"].append([n, [r(100 * (loc.loc[loc["fam"] == f, "region"] == n).mean(), 1) for f in ORDRE]])
+    # Les employeurs qui recrutent pour eux-mêmes : ni cabinet, ni intérim, ni annonces d'indépendants
+    e = df[df["famille"] != "indep"].copy()
+    naf = e["entreprise"].str.strip().map(lambda n: (base.get(n) or {}).get("naf") or "")
+    e = e[~(naf.str.startswith("78") | (naf == "70.22Z") | e["entreprise"].str.contains(INTERMEDIAIRE, case=False, regex=True))]
+    e["cle"] = e["entreprise"].str.strip().str.lower()
+    res["employeurs"] = {}
+    for f in ORDRE:
+        x = e[e["fam"] == f]
+        res["employeurs"][f] = [[x.loc[x["cle"] == k, "entreprise"].iloc[0].strip(), int(n)] for k, n in x["cle"].value_counts().head(6).items()]
+    # Les relevés comparables : même méthode de collecte depuis le 6 octobre
+    releves = {}
+    for p in sorted((RACINE / "data" / "actives").glob("*.csv")):
+        if p.stem >= "2026-10-06":
+            a = pd.read_csv(p, dtype=str)
+            releves[p.stem] = a[a["rome"].isin(FAMILLE)].set_index("id")["rome"].map(FAMILLE)
+    jours = list(releves)
+    depart = releves[jours[0]]
+    res["mouvement"] = {"dates": jours, "actives": {f: [int((x == f).sum()) for x in releves.values()] for f in ORDRE},
+                        "total": [len(x) for x in releves.values()],
+                        "restantes": [r(100 * depart.index.isin(x.index).mean(), 1) for x in releves.values()]}
+    reste = pd.DataFrame({"fam": depart, "reste": depart.index.isin(releves[jours[-1]].index)})
+    res["mouvement"]["chi2"] = chi2(reste, "fam", "reste", ORDRE)
+    return res
+
+
+def puydedome(d):
+    """La taille de l'entreprise et le fait de publier une annonce, dans le commerce du Puy-de-Dôme."""
+    x = pd.DataFrame(d["entreprises"])
+    grande = x["effectif"].astype(int) >= 21                      # code 21 de l'Insee : 50 à 99 salariés
+    x = x.assign(taille=np.where(grande, "50 salariés ou plus", "10 à 49 salariés"), recrute=x["annonces"] > 0)
+    t = chi2(x, "taille", "recrute", ["10 à 49 salariés", "50 salariés ou plus"])
+    t["fisher_p"] = float(stats.fisher_exact(t["observe"]).pvalue)
+    t["recruteuses"] = [[e["nom"], int(e["annonces"])] for e in d["entreprises"] if e["annonces"]]
+    return {**{k: d[k] for k in ("annonces", "annonces_nommees", "annonces_ambigues")}, "test": t}
 
 
 def main():
@@ -248,7 +305,12 @@ def main():
     # H7 — le croisement avec la base des entreprises : taille et activité de l'employeur
     f = RACINE / "data" / "entreprises.json"
     if f.exists():
-        res["entreprises"] = entreprises(df, s, json.loads(f.read_text(encoding="utf-8")))
+        base = json.loads(f.read_text(encoding="utf-8"))
+        res["entreprises"] = entreprises(df, s, base)
+        res["marche"] = marche(df, base)
+    f = RACINE / "data" / "puydedome.json"
+    if f.exists():
+        res["puydedome"] = puydedome(json.loads(f.read_text(encoding="utf-8")))
 
     (RACINE / "data" / "analyses.json").write_text(json.dumps(res, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return res

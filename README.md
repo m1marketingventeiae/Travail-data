@@ -14,11 +14,12 @@ le site, le nettoyage et les tests fonctionnent sans aucune clé.
 | Page | |
 |---|---|
 | `index.html` | la question, le résultat principal, le verdict de chaque hypothèse |
+| `marche.html` | le marché : compétences, employeurs, régions, rythme, Puy-de-Dôme |
 | `tests.html` | une fiche par hypothèse : variables, test, condition, résultat, taille d'effet, conclusion |
 | `situer.html` | comparer un salaire proposé aux offres du même type |
 | `recommandations.html` | ce qu'on en tire, et les limites |
 | `donnees.html` | sources, nettoyage, variables, groupe témoin, croisement avec la base des entreprises |
-| `explorer.html` et `salaires`, `exigences`, `recruteurs`, `mouvement`, `desordre` | les offres avec filtres, carte et graphiques descriptifs (TD 1) |
+| `explorer.html` et `salaires`, `exigences`, `recruteurs`, `mouvement`, `desordre` | en annexe : les offres avec filtres, carte et graphiques descriptifs (TD 1) |
 
 ## Refaire les calculs
 
@@ -27,6 +28,7 @@ pip install -r requirements.txt
 python3 scripts/resumer.py        # nettoie et assemble les offres -> data/resume.json
 python3 scripts/temoin.py         # groupe témoin marketing, depuis le dépôt du cours -> data/temoin.json
 python3 scripts/entreprises.py    # base publique des entreprises, sans clé -> data/entreprises.json
+python3 scripts/puydedome.py      # entreprises du commerce du 63 et leurs annonces -> data/puydedome.json
 python3 scripts/analyser.py       # tous les tests -> data/analyses.json
 python3 -m http.server 8125       # puis http://localhost:8125
 ```
@@ -126,6 +128,7 @@ data/externes/*.csv     HelloWork, Adzuna, Welcome to the Jungle, Indeed, relev�
 scripts/resumer.py      nettoie, déduplique, place sur la carte
 scripts/temoin.py       même nettoyage sur les 23 métiers du marketing du dépôt du cours
 scripts/entreprises.py  SIREN, activité et taille de chaque employeur
+scripts/puydedome.py    les entreprises du commerce du Puy-de-Dôme, et celles qui publient
 scripts/analyser.py     les tests
 ```
 
@@ -137,7 +140,7 @@ scripts/analyser.py     les tests
 ## Relancer la collecte un jour
 
 Avec de nouvelles clés francetravail.io : `cp .env.example .env`, y mettre les identifiants, puis `python3 scripts/extraire.py`.
-Relancer ensuite les quatre scripts ci-dessus et relire les verdicts.
+Relancer ensuite les scripts ci-dessus et relire les verdicts.
 
 ## Règles
 

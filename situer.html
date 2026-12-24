@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Situer une offre du retail ou du commerce</title>
 <meta name="description" content="Comparez un salaire proposé aux offres observées du même type et à une estimation à profil égal.">
-<link rel="stylesheet" href="assets/site.css?v=1">
+<link rel="stylesheet" href="assets/site.css?v=2">
 </head>
 <body class="etude">
-<script src="assets/nav.js?v=1"></script>
+<script src="assets/nav.js?v=2"></script>
 <main>
 <section class="bande jaune"><div>
 <h1>Situer une offre</h1><p class="chapo">Entrez un salaire proposé : la page le compare aux CDI du même type, relevés au 26 octobre 2026.</p>
@@ -26,7 +26,7 @@
 <div><h3>L'estimation à profil égal</h3><p>Elle additionne les effets de la régression : famille, niveau, expérience, région, anglais. Elle repose sur les <span data-v="h3.avec_anglais.n|n"></span> offres de France Travail qui précisent l'expérience, une source qui affiche des salaires plus bas que les autres. Elle n'explique que <span data-v="h3.avec_anglais.r2|part"></span> des différences : c'est un ordre de grandeur, pas une promesse.</p></div></div>
 </div></section>
 </main>
-<script src="assets/etude.js?v=1"></script>
+<script src="assets/etude.js?v=2"></script>
 <script>Etude.demarrer((A, R) => {
   const ROME = Object.fromEntries(Object.entries(A.familles).map(([f, m]) => [f, m.map(x => x[0])])), C = A.h3.avec_anglais.coefs, f = document.getElementById("f");
   const base = R.offres.filter(o => o.famille === "cdi" && o.temps !== "partiel" && o.smin != null).map(o => ({ o, s: (o.smin + (o.smax ?? o.smin)) / 2 })).filter(x => x.s >= 15000 && x.s <= 200000);

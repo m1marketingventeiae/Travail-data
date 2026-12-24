@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Les données : sources, nettoyage, variables</title>
 <meta name="description" content="D'où viennent les offres, ce qui a été retiré, comment les variables sont construites, et le groupe témoin.">
-<link rel="stylesheet" href="assets/site.css?v=1">
+<link rel="stylesheet" href="assets/site.css?v=2">
 </head>
 <body class="etude">
-<script src="assets/nav.js?v=1"></script>
+<script src="assets/nav.js?v=2"></script>
 <main>
 <section class="bande jaune"><div>
 <h1>Les données</h1><p class="chapo"><span data-v="echantillon.offres|n"></span> offres publiées par <span data-v="echantillon.employeurs|n"></span> employeurs, relevées jusqu'au 26 octobre 2026. <span data-v="echantillon.salaires|n"></span> sont des CDI au salaire exploitable : ce sont elles qui servent aux comparaisons de salaire.</p>
@@ -30,7 +30,7 @@
 <div><figure><div class="t">Écarts de salaire moyen, France Travail seul</div><div class="g" data-g="temoin"></div><figcaption>Quatre familles comparées deux à deux, au 26 octobre 2026. Un intervalle gris contient zéro : pas de différence établie.</figcaption></figure></div></div>
 </div></section>
 <section class="bande doux"><div>
-<div class="deux"><div><h2>Le croisement avec la base des entreprises</h2><p>Les annonces ne donnent pas le numéro SIREN. Nous avons donc cherché chaque employeur par son nom dans la base publique des entreprises, pour connaître sa taille et son activité.</p><p><span data-v="entreprises.trouves|n"></span> employeurs sur <span data-v="entreprises.employeurs|n"></span> ont été retrouvés. Nous n'acceptons qu'un nom identique, sinon l'employeur reste inconnu. Sur 40 rapprochements tirés au hasard et relus, 4 paraissent douteux : des sigles courts portés par plusieurs entreprises.</p><p>Ce croisement montre aussi combien d'annonces passent par un cabinet ou une agence. Le nom affiché n'est alors pas celui du futur employeur.</p></div>
+<div class="deux"><div><h2>Le croisement avec la base des entreprises</h2><p>Les annonces ne donnent pas le numéro SIREN. Nous avons donc cherché chaque employeur par son nom dans la base publique des entreprises, pour connaître sa taille et son activité.</p><p><span data-v="entreprises.trouves|n"></span> employeurs sur <span data-v="entreprises.employeurs|n"></span> ont été retrouvés. Nous n'acceptons qu'un nom identique, sinon l'employeur reste inconnu. Sur 40 rapprochements tirés au hasard et relus, 4 paraissent douteux : des sigles courts portés par plusieurs entreprises.</p><p>Dans l'autre sens, nous sommes aussi partis des <span data-v="puydedome.test.n|n"></span> entreprises du commerce du Puy-de-Dôme pour voir lesquelles publient une annonce.</p><p>Ce croisement montre aussi combien d'annonces passent par un cabinet ou une agence. Le nom affiché n'est alors pas celui du futur employeur.</p></div>
 <div><figure><div class="t">Part des offres publiées par un intermédiaire</div><div class="g" data-g="intermediaires"></div><figcaption>Cabinets de recrutement, conseil et intérim, d'après l'activité officielle ou le nom. <span data-v="entreprises.intermediaires.n|n"></span> offres dont l'employeur est retrouvé, hors annonces d'indépendants, au 26 octobre 2026.</figcaption></figure></div></div>
 </div></section>
 <section class="bande "><div>
@@ -39,11 +39,12 @@
 python3 scripts/resumer.py       # nettoie et assemble les offres
 python3 scripts/temoin.py        # prépare le groupe témoin
 python3 scripts/entreprises.py   # retrouve la taille et l'activité des employeurs
+python3 scripts/puydedome.py     # les entreprises du commerce du 63 et leurs annonces
 python3 scripts/analyser.py      # lance les tests</pre>
 <p><a href="data/resume.json" download>Les offres nettoyées (JSON)</a>, <a href="data/analyses.json" download>les résultats des tests (JSON)</a> et <a href="https://github.com/m1marketingventeiae/Travail-data">le dépôt complet</a>.</p>
 </div></section>
 </main>
-<script src="assets/etude.js?v=1"></script>
+<script src="assets/etude.js?v=2"></script>
 <script>Etude.demarrer(A => {
   const t = Object.entries(A.echantillon.par_source), n = A.echantillon.offres; let cumul = 0;
   document.getElementById("sources").innerHTML = tableau(["Source", "Offres", "Part", "Part cumulée"], t.map(([s, v]) => [s, nbf(v), nbf(100 * v / n, 1) + " %", nbf(100 * (cumul += v) / n, 1) + " %"]));

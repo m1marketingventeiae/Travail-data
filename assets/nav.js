@@ -1,6 +1,6 @@
 /* L'en-tête et le pied, identiques sur toutes les pages. Chemins relatifs : le site vit dans /Travail-data/ sur GitHub Pages. */
 (() => {
-  const PAGES = [["index.html", "L'étude"], ["tests.html", "Les tests"], ["situer.html", "Situer une offre"], ["recommandations.html", "Recommandations"], ["donnees.html", "Les données"], ["explorer.html", "Explorer les offres"]];
+  const PAGES = [["index.html", "L'étude"], ["marche.html", "Le marché"], ["tests.html", "Les tests"], ["situer.html", "Situer une offre"], ["recommandations.html", "Recommandations"], ["donnees.html", "Les données"], ["explorer.html", "Annexe"]];
   const EXPLORER = ["explorer.html", "salaires.html", "exigences.html", "recruteurs.html", "mouvement.html", "desordre.html"];
   const ici = location.pathname.split("/").pop() || "index.html";
   const actif = u => u === ici || (u === "explorer.html" && EXPLORER.includes(ici));
